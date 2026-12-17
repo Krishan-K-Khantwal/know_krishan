@@ -428,3 +428,21 @@ function initDriftWall() {
 
   animateDrift();
 }
+if ("IntersectionObserver" in window) {
+  const sidePromptObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      });
+    },
+    { threshold: 0.25 },
+  );
+
+  document
+    .querySelectorAll("#krishanDossierSection .side-prompt-card")
+    .forEach((card) => sidePromptObserver.observe(card));
+} else {
+  document
+    .querySelectorAll("#krishanDossierSection .side-prompt-card")
+    .forEach((card) => card.classList.add("is-visible"));
+}

@@ -247,3 +247,75 @@
   color: #c084fc !important;
   border: 1px solid rgba(168, 85, 247, 0.35) !important;
 }
+/* Desktop-only animated Hinge side prompt cards */
+#krishanDossierSection .side-prompts-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 12;
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  #krishanDossierSection .side-prompts-layer {
+    display: block;
+  }
+}
+
+#krishanDossierSection .side-prompt-card {
+  position: absolute;
+  width: clamp(235px, 22vw, 300px);
+  background: rgba(17, 19, 25, 0.9);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 3px solid var(--accent-lime);
+  border-radius: 16px;
+  padding: 15px 16px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transform: translate3d(0, 26px, 0) scale(0.96);
+  transition:
+    opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+}
+
+#krishanDossierSection .side-prompt-card.from-left {
+  left: max(20px, 3vw);
+  transform: translate3d(-34px, 18px, 0) scale(0.96);
+}
+
+#krishanDossierSection .side-prompt-card.from-right {
+  right: max(20px, 3vw);
+  border-left-color: var(--accent-cyan);
+  transform: translate3d(34px, 18px, 0) scale(0.96);
+}
+
+#krishanDossierSection .side-prompt-card.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+#krishanDossierSection .side-prompt-q {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-lime);
+  margin-bottom: 6px;
+  display: block;
+}
+
+#krishanDossierSection .side-prompt-card.from-right .side-prompt-q {
+  color: var(--accent-cyan);
+}
+
+#krishanDossierSection .side-prompt-a {
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text-main);
+}

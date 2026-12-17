@@ -1,0 +1,50 @@
+/* Roles page layout helpers that are cleaner as CSS */
+.roles-body { min-height: 100vh; }
+
+.roles-container {
+  max-width: 860px;
+  margin: 100px auto 60px auto;
+  padding: 0 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.urgent-stamp {
+  position: absolute;
+  top: 0;
+  right: 30px;
+  font-family: 'Righteous', cursive;
+  font-size: 1.2rem;
+  color: #ef4444;
+  border: 4px dashed #ef4444;
+  padding: 6px 14px;
+  text-transform: uppercase;
+  transform: rotate(12deg);
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 3px 3px 0px #ef4444;
+  z-index: 10;
+}
+
+.jd-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 15px; }
+.jd-list li { position: relative; padding-left: 30px; font-size: 1.05rem; }
+.jd-list li::before { content: '⚡'; position: absolute; left: 0; font-size: 1rem; }
+
+.badge-pop.badge-perks {
+  background: rgba(168, 85, 247, 0.12) !important;
+  color: #c084fc !important;
+  border: 1px solid rgba(168, 85, 247, 0.35) !important;
+}
+
+@media (max-width: 768px) {
+  .roles-container { margin-top: 80px; }
+  .urgent-stamp {
+    position: static;
+    display: inline-block;
+    margin-bottom: 12px;
+    transform: rotate(-3deg);
+    font-size: 0.95rem;
+  }
+}

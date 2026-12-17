@@ -1,0 +1,104 @@
+/* Base / tokens that are easier as CSS */
+:root {
+  --bg-primary: #fffdf7;
+  --bg-secondary: #fef08a;
+  --text-dark: #121212;
+  --accent-pink: #ff4071;
+  --accent-cyan: #00e5ff;
+  --accent-yellow: #ffe600;
+  --accent-purple: #7000ff;
+  --border-dark: #121212;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg-primary); color: var(--text-dark); line-height: 1.6; }
+
+/* Custom cursor */
+.cursor-dot {
+  width: 8px; height: 8px; background: var(--accent-pink); border-radius: 50%;
+  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999;
+}
+.cursor-ring {
+  width: 34px; height: 34px; border: 2px solid var(--border-dark); border-radius: 50%;
+  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9998;
+}
+@media (hover: none) and (pointer: coarse) {
+  .cursor-dot, .cursor-ring { display: none !important; }
+  body { cursor: auto !important; }
+}
+
+/* Animations */
+@keyframes pulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16,185,129,0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(16,185,129,0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16,185,129,0); }
+}
+@keyframes jitter {
+  0% { transform: rotate(-6deg) translate(0px, 0px); }
+  100% { transform: rotate(-5deg) translate(2px, 2px); }
+}
+.pulse-dot { animation: pulse 1.8s infinite; }
+.animate-shake { animation: jitter 0.25s infinite alternate; }
+
+/* JS-toggled / stateful bits that are cleaner in CSS */
+.indicator-step.active { background: #121212; color: #fff; transform: translate(1px,1px); box-shadow: none; }
+.quiz-card { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateX(40px) scale(0.98); transition: opacity 0.35s ease, transform 0.4s cubic-bezier(0.2,0.9,0.4,1), visibility 0.4s; pointer-events: none; z-index: 1; }
+.quiz-card.active { opacity: 1; visibility: visible; transform: translateX(0) scale(1); pointer-events: auto; z-index: 2; }
+.quiz-btn.selected { background: #ffe600 !important; transform: translate(2px,2px); box-shadow: 1px 1px 0px #121212 !important; }
+.btn-match.pass { background: #10b981 !important; color: #fff; }
+.btn-match.fail { background: #ef4444 !important; color: #fff; }
+
+/* Drift wall layout (JS animates transform) */
+.drift-stage { overflow: hidden; }
+.drift-board { will-change: transform; }
+.drift-row.offset-1 { transform: translateX(-120px); }
+.drift-row.offset-2 { transform: translateX(-50px); }
+.drift-row.offset-3 { transform: translateX(-160px); }
+
+/* Confine horizontal bleed without killing sticky */
+.drift-stage, .drift-wall-container { overflow-x: hidden; }
+
+/* Small-screen structural overrides that are awkward as utility-only without cluttering markup */
+@media (max-width: 900px) {
+  .status-badge-desktop { display: none !important; }
+  .sticky-visual-wrapper {
+    position: sticky !important; top: 60px !important; height: 220px !important;
+    width: 100% !important; padding: 8px 12px !important; z-index: 50 !important;
+    background: #fffdf7 !important; border-bottom: 3px solid #121212 !important;
+    display: flex !important; align-items: center !important; justify-content: center !important;
+  }
+  .character-card-mobile {
+    width: 100% !important; max-width: 220px !important; height: 195px !important;
+    margin: 0 auto !important; border-width: 3px !important; box-shadow: 4px 4px 0px #121212 !important;
+  }
+  .character-img { max-height: 120px !important; width: auto !important; }
+  .sticker-mobile { font-size: 0.6rem !important; top: 6px !important; padding: 2px 6px !important; transform: rotate(-3deg) !important; }
+  .censored-mobile { font-size: 0.65rem !important; letter-spacing: 1px !important; padding: 3px 8px !important; white-space: nowrap !important; width: auto !important; max-width: 90% !important; }
+  .badge-1 { bottom: 30px !important; left: 8px !important; top: auto !important; right: auto !important; font-size: 0.55rem !important; padding: 2px 5px !important; transform: rotate(6deg) !important; }
+  .badge-2 { top: 10px !important; right: 8px !important; bottom: auto !important; left: auto !important; font-size: 0.55rem !important; padding: 2px 5px !important; transform: rotate(-6deg) !important; white-space: nowrap !important; }
+  .badge-quiz { bottom: 30px !important; right: 8px !important; top: auto !important; left: auto !important; font-size: 0.55rem !important; padding: 2px 5px !important; transform: rotate(-4deg) !important; }
+  .badge-formal-1, .badge-casual-1 { bottom: 28px !important; left: 8px !important; font-size: 0.55rem !important; padding: 2px 5px !important; }
+  .badge-formal-2, .badge-casual-2 { top: 12px !important; right: 8px !important; font-size: 0.55rem !important; padding: 2px 5px !important; }
+  .stamp-verified { top: 38px !important; left: 8px !important; font-size: 0.5rem !important; padding: 2px 4px !important; }
+  .snack-doodle { display: none !important; }
+  .layer-indicator { bottom: 5px !important; gap: 3px !important; }
+  .indicator-step { font-size: 0.52rem !important; padding: 2px 4px !important; border-radius: 3px !important; box-shadow: 1px 1px 0px #121212 !important; }
+  .content-stream-mobile { width: 100% !important; padding: 20px 16px 60px 16px !important; }
+  .panel { min-height: auto !important; padding: 30px 0 !important; }
+  .hero-title-mobile { font-size: 2.4rem !important; }
+  .hero-subtitle-mobile { font-size: 1rem !important; }
+  .quick-specs-grid { grid-template-columns: 1fr !important; gap: 10px !important; }
+  .interactive-card { padding: 20px 14px !important; }
+  .card-hero-title { font-size: 1.6rem !important; }
+  .card-hero-subtitle { font-size: 0.95rem !important; }
+  .q-heading { font-size: 1.15rem !important; }
+  .quiz-btn { font-size: 0.88rem !important; padding: 10px 12px !important; }
+  .score-display { font-size: 2.2rem !important; }
+  .drift-wall-header h2 { font-size: 1.8rem !important; }
+  .drift-stage { height: 440px !important; }
+  .drift-board { transform: rotate(-6deg) scale(0.9) !important; }
+  .drift-cell { width: 140px !important; height: 105px !important; }
+  .nav-actions-mobile { gap: 6px; }
+  .nav-pill-mobile { font-size: 0.72rem !important; padding: 6px 10px !important; }
+}

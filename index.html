@@ -1,8 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
     <link rel="shortcut icon" href="images/rn.png" />
     <title>KRISHAN KUMAR KHANTWAL | ULTIMATE MASTI TIME</title>
 
@@ -13,470 +16,254 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
   </head>
-  <body>
-    <div class="cursor-dot" id="cursorDot"></div>
-    <div class="cursor-ring" id="cursorRing"></div>
+  <body class="font-body bg-paper text-ink leading-[1.6]">
+    <div class="w-2 h-2 bg-pop-pink rounded-full fixed top-0 left-0 pointer-events-none z-[9999] [@media(hover:none)_and_(pointer:coarse)]:hidden" id="cursorDot"></div>
+    <div class="w-[34px] h-[34px] border-2 border-ink rounded-full fixed top-0 left-0 pointer-events-none z-[9998] [@media(hover:none)_and_(pointer:coarse)]:hidden" id="cursorRing"></div>
 
-    <header class="navbar">
-      <div class="brand">KRISHAN.EXE</div>
+    <header class="fixed top-0 left-0 w-full h-[60px] min-[901px]:h-[70px] bg-paper border-b-[3px] border-ink flex items-center justify-between px-4 min-[901px]:px-[5%] z-[100]">
+      <div class="font-display text-[1.3rem] min-[901px]:text-[1.6rem] tracking-[1px]">KRISHAN.EXE</div>
 
-      <div class="status-badge">
-        <span class="pulse-dot"></span> AVAILABLE FOR MASTI & FOOD
+      <div class="hidden min-[901px]:flex items-center gap-2 text-[0.85rem] font-bold bg-slate-100 px-[14px] py-[6px] rounded-full border-2 border-ink">
+        <span class="w-[10px] h-[10px] bg-emerald-500 rounded-full inline-block animate-pulse-dot"></span> AVAILABLE FOR MASTI &amp; FOOD
       </div>
 
-      <div class="nav-actions">
-        <!-- New Careers / JD Button -->
-        <a href="roles.html" class="cta-pill-nav pill-jd"> Careers (1) ⚡ </a>
-
-        <!-- Original Match CTA -->
-        <a href="#compatibility" class="cta-pill-nav"> Check Match % </a>
+      <div class="flex items-center gap-[6px] min-[901px]:gap-[10px]">
+        <a href="roles.html" class="no-underline font-bold text-[0.72rem] min-[901px]:text-[0.9rem] text-ink bg-pop-cyan px-[10px] min-[901px]:px-[18px] py-[6px] min-[901px]:py-2 border-2 border-ink shadow-blockSm transition-all duration-150 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#121212] hover:bg-pop-pink hover:text-white">Careers (1) ⚡</a>
+        <a href="#compatibility" class="no-underline font-bold text-[0.72rem] min-[901px]:text-[0.9rem] text-ink bg-pop-yellow px-[10px] min-[901px]:px-[18px] py-[6px] min-[901px]:py-2 border-2 border-ink shadow-blockSm transition-all duration-150 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#121212]">Check Match %</a>
       </div>
     </header>
 
-    <main class="scroll-container" id="scrollContainer">
-      <aside class="sticky-visual-wrapper">
-        <div class="character-card">
-          <!-- Layer 1: Formal (Corporate & Sharp) -->
-          <div class="char-layer layer-formal" id="layerFormal">
-            <div class="avatar-ph avatar-suit">
-              <span class="sticker tag-impress">💼 DRESSED TO IMPRESS</span>
-              <div class="avatar-silhouette suit-art">
+    <main class="scroll-container block min-[901px]:flex w-full mt-[60px] min-[901px]:mt-[70px] relative" id="scrollContainer">
+      <aside class="sticky top-[60px] w-full h-[220px] px-3 py-2 bg-paper border-b-[3px] border-ink z-50 flex items-center justify-center min-[901px]:top-[70px] min-[901px]:h-[calc(100vh-70px)] min-[901px]:w-auto min-[901px]:flex-[0_0_45%] min-[901px]:bg-transparent min-[901px]:border-b-0 min-[901px]:z-auto min-[901px]:p-10">
+        <div class="w-full max-w-[220px] h-[195px] mx-auto border-[3px] border-ink rounded-[20px] bg-white relative shadow-[4px_4px_0px_#121212] overflow-hidden min-[901px]:max-w-[420px] min-[901px]:h-[520px] min-[901px]:border-4 min-[901px]:shadow-block">
+          <div class="absolute inset-0 w-full h-full flex items-center justify-center flex-col bg-[#ffeaec] z-[4]" id="layerFormal">
+            <div class="flex flex-col items-center justify-center h-full w-full relative">
+              <span class="text-[0.6rem] min-[901px]:text-[0.8rem] font-bold border-2 border-ink px-[6px] min-[901px]:px-3 py-[2px] min-[901px]:py-[6px] absolute top-[6px] min-[901px]:top-[25px] shadow-blockSm bg-white rotate-[-3deg] min-[901px]:-rotate-[4deg] z-[5]">💼 DRESSED TO IMPRESS</span>
+              <div class="flex items-center justify-center h-full w-full select-none">
                 <img
                   src="images/formal.png"
                   alt="Formal look"
-                  class="character-img"
+                  class="max-w-[85%] max-h-[120px] min-[901px]:max-h-[340px] w-auto h-auto object-contain pointer-events-none [filter:drop-shadow(4px_4px_0px_#121212)]"
                 />
               </div>
-              <div class="floating-badge badge-formal-1">📈 99% SYNERGY</div>
-              <div class="floating-badge badge-formal-2">👔 RISHTA READY</div>
-              <div class="stamp-verified">APPROVED BY SHARMA JI</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-pop-cyan text-ink shadow-[2px_2px_0px_#121212] z-[6] bottom-[30px] left-[8px] rotate-[6deg] min-[901px]:bottom-[55px] min-[901px]:left-[20px] min-[901px]:-rotate-6">📈 99% SYNERGY</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-emerald-500 text-white shadow-[2px_2px_0px_#121212] z-[6] top-[10px] right-[8px] rotate-[-6deg] min-[901px]:top-[140px] min-[901px]:right-[25px] min-[901px]:rotate-[7deg]">👔 RISHTA READY</div>
+              <div class="absolute top-[38px] left-[8px] min-[901px]:top-[85px] min-[901px]:left-[20px] border-2 border-dashed border-pop-pink text-pop-pink font-display text-[0.5rem] min-[901px]:text-[0.72rem] px-[4px] min-[901px]:px-2 py-[2px] min-[901px]:py-[3px] rotate-[-12deg] bg-white/90 shadow-[2px_2px_0px_#ff4071] pointer-events-none z-[6]">APPROVED BY SHARMA JI</div>
             </div>
           </div>
 
-          <!-- Layer 2: Casual (Comfy & Snack Hungry) -->
-          <div class="char-layer layer-casual" id="layerCasual">
-            <div class="avatar-ph avatar-hoodie">
-              <span class="sticker tag-chill">🍕 CHATPAT LOVER</span>
-              <div class="avatar-silhouette suit-art">
+          <div class="absolute inset-0 w-full h-full flex items-center justify-center flex-col bg-[#e0f9ff] z-[3] opacity-0" id="layerCasual">
+            <div class="flex flex-col items-center justify-center h-full w-full relative">
+              <span class="text-[0.6rem] min-[901px]:text-[0.8rem] font-bold border-2 border-ink px-[6px] min-[901px]:px-3 py-[2px] min-[901px]:py-[6px] absolute top-[6px] min-[901px]:top-[25px] shadow-blockSm bg-white rotate-[-3deg] min-[901px]:-rotate-[4deg] z-[5]">🍕 CHATPAT LOVER</span>
+              <div class="flex items-center justify-center h-full w-full select-none">
                 <img
                   src="images/casual.png"
                   alt="Casual look"
-                  class="character-img"
+                  class="max-w-[85%] max-h-[120px] min-[901px]:max-h-[340px] w-auto h-auto object-contain pointer-events-none [filter:drop-shadow(4px_4px_0px_#121212)]"
                 />
               </div>
-              <div class="floating-badge badge-casual-1">🧃 JUICE BOX FUEL</div>
-              <div class="floating-badge badge-casual-2">🛋️ BED ROT EXPERT</div>
-              <div class="snack-doodle">⚡ 0% PROFESSIONAL</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-pop-yellow text-ink shadow-[2px_2px_0px_#121212] z-[6] bottom-[28px] left-[8px] rotate-[5deg] min-[901px]:bottom-[60px] min-[901px]:left-[25px]">🧃 JUICE BOX FUEL</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-orange-500 text-white shadow-[2px_2px_0px_#121212] z-[6] top-[12px] right-[8px] rotate-[-8deg] min-[901px]:top-[130px] min-[901px]:right-[20px]">🛋️ BED ROT EXPERT</div>
+              <div class="hidden min-[901px]:block absolute bottom-[100px] right-[25px] font-bold text-[0.7rem] bg-white border-2 border-ink px-[6px] py-[3px] rotate-[4deg] shadow-[2px_2px_0px_#121212] z-[6]">⚡ 0% PROFESSIONAL</div>
             </div>
           </div>
 
-          <!-- Layer 3: Beach / Real Self -->
-          <div class="char-layer layer-beach" id="layerBeach">
-            <div class="avatar-ph avatar-swim">
-              <span class="sticker tag-wild">🏖️ VACATION OVERHEAT</span>
-              <div class="avatar-silhouette suit-art">
+          <div class="absolute inset-0 w-full h-full flex items-center justify-center flex-col bg-[#fff0b3] z-[2] opacity-0" id="layerBeach">
+            <div class="flex flex-col items-center justify-center h-full w-full relative">
+              <span class="text-[0.6rem] min-[901px]:text-[0.8rem] font-bold border-2 border-ink px-[6px] min-[901px]:px-3 py-[2px] min-[901px]:py-[6px] absolute top-[6px] min-[901px]:top-[25px] shadow-blockSm bg-white rotate-[-3deg] min-[901px]:-rotate-[4deg] z-[5]">🏖️ VACATION OVERHEAT</span>
+              <div class="flex items-center justify-center h-full w-full select-none">
                 <img
                   src="images/nanga.jpg"
                   alt="Real Self look"
-                  class="character-img"
+                  class="max-w-[85%] max-h-[120px] min-[901px]:max-h-[340px] w-auto h-auto object-contain pointer-events-none [filter:drop-shadow(4px_4px_0px_#121212)]"
                 />
               </div>
-              <div class="censored-bar animate-shake">
+              <div class="animate-shake absolute bg-black text-white font-black tracking-[1px] min-[901px]:tracking-[2px] text-[0.65rem] min-[901px]:text-[1.1rem] px-[8px] min-[901px]:px-6 py-[3px] min-[901px]:py-[10px] rotate-[-6deg] border-2 border-white z-[6] whitespace-nowrap min-[901px]:whitespace-normal w-auto max-w-[90%] min-[901px]:max-w-none">
                 TOP SECRET // CENSORED
               </div>
-              <div class="floating-badge badge-1">🔥 100°C</div>
-              <div class="floating-badge badge-2">⚠️ MOM DO NOT LOOK</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-pop-pink text-white shadow-[2px_2px_0px_#121212] z-[6] bottom-[30px] left-[8px] rotate-[6deg] min-[901px]:bottom-[60px] min-[901px]:left-[30px] min-[901px]:rotate-[10deg]">🔥 100°C</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-pop-yellow text-ink shadow-[2px_2px_0px_#121212] z-[6] top-[10px] right-[8px] rotate-[-6deg] whitespace-nowrap min-[901px]:top-[158px] min-[901px]:right-[55px] min-[901px]:rotate-[-8deg]">⚠️ MOM DO NOT LOOK</div>
             </div>
           </div>
 
-          <!-- Layer 4: Quiz Mode -->
-          <div class="char-layer layer-quiz" id="layerQuiz">
-            <div class="avatar-ph avatar-nerd">
-              <span class="sticker tag-quiz">🧠 RAB ne bnai jodi?</span>
-              <div class="avatar-silhouette suit-art">
+          <div class="absolute inset-0 w-full h-full flex items-center justify-center flex-col bg-[#f3e8ff] z-[1] opacity-0" id="layerQuiz">
+            <div class="flex flex-col items-center justify-center h-full w-full relative">
+              <span class="text-[0.6rem] min-[901px]:text-[0.8rem] font-bold border-2 border-ink px-[6px] min-[901px]:px-3 py-[2px] min-[901px]:py-[6px] absolute top-[6px] min-[901px]:top-[25px] shadow-blockSm bg-white rotate-[-3deg] min-[901px]:-rotate-[4deg] z-[5]">🧠 RAB ne bnai jodi?</span>
+              <div class="flex items-center justify-center h-full w-full select-none">
                 <img
                   src="images/pic5.jpg"
                   alt="Quiz Mode look"
-                  class="character-img"
+                  class="max-w-[85%] max-h-[120px] min-[901px]:max-h-[340px] w-auto h-auto object-contain pointer-events-none [filter:drop-shadow(4px_4px_0px_#121212)]"
                 />
               </div>
-              <div class="floating-badge badge-quiz">⚡ 100% FOCUS</div>
+              <div class="absolute font-bold text-[0.55rem] min-[901px]:text-[0.75rem] border-2 border-ink px-[5px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 bg-pop-purple text-white shadow-[2px_2px_0px_#121212] z-[6] bottom-[30px] right-[8px] rotate-[-4deg] min-[901px]:bottom-[60px] min-[901px]:right-[25px] min-[901px]:-rotate-6">⚡ 100% FOCUS</div>
             </div>
           </div>
 
-          <!-- Layer Indicator HUD (4 Steps) -->
-          <div class="layer-indicator">
-            <span class="indicator-step active" id="dot1">01 Formal</span>
-            <span class="indicator-step" id="dot2">02 Casual</span>
-            <span class="indicator-step" id="dot3">03 Real Self</span>
-            <span class="indicator-step" id="dot4">04 Quiz Mode</span>
+          <div class="absolute bottom-[5px] min-[901px]:bottom-4 left-1/2 -translate-x-1/2 flex justify-center items-center gap-[3px] min-[901px]:gap-[6px] w-max z-10">
+            <span class="active text-[0.52rem] min-[901px]:text-[0.72rem] font-bold bg-white border-2 border-ink px-[4px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 rounded-[3px] min-[901px]:rounded-[6px] shadow-[1px_1px_0px_#121212] min-[901px]:shadow-[2px_2px_0px_#121212] whitespace-nowrap transition-all duration-200 [&.active]:bg-ink [&.active]:text-white [&.active]:translate-x-[1px] [&.active]:translate-y-[1px] [&.active]:shadow-none" id="dot1">01 Formal</span>
+            <span class="text-[0.52rem] min-[901px]:text-[0.72rem] font-bold bg-white border-2 border-ink px-[4px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 rounded-[3px] min-[901px]:rounded-[6px] shadow-[1px_1px_0px_#121212] min-[901px]:shadow-[2px_2px_0px_#121212] whitespace-nowrap transition-all duration-200 [&.active]:bg-ink [&.active]:text-white [&.active]:translate-x-[1px] [&.active]:translate-y-[1px] [&.active]:shadow-none" id="dot2">02 Casual</span>
+            <span class="text-[0.52rem] min-[901px]:text-[0.72rem] font-bold bg-white border-2 border-ink px-[4px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 rounded-[3px] min-[901px]:rounded-[6px] shadow-[1px_1px_0px_#121212] min-[901px]:shadow-[2px_2px_0px_#121212] whitespace-nowrap transition-all duration-200 [&.active]:bg-ink [&.active]:text-white [&.active]:translate-x-[1px] [&.active]:translate-y-[1px] [&.active]:shadow-none" id="dot3">03 Real Self</span>
+            <span class="text-[0.52rem] min-[901px]:text-[0.72rem] font-bold bg-white border-2 border-ink px-[4px] min-[901px]:px-2 py-[2px] min-[901px]:py-1 rounded-[3px] min-[901px]:rounded-[6px] shadow-[1px_1px_0px_#121212] min-[901px]:shadow-[2px_2px_0px_#121212] whitespace-nowrap transition-all duration-200 [&.active]:bg-ink [&.active]:text-white [&.active]:translate-x-[1px] [&.active]:translate-y-[1px] [&.active]:shadow-none" id="dot4">04 Quiz Mode</span>
           </div>
         </div>
       </aside>
 
-      <section class="content-stream">
-        <section class="panel panel-1" id="panel1">
-          <div class="badge-pop">LIMITED TIME AVAILABILITY</div>
-          <h1 class="hero-title">
-            Meet <span class="neon-highlight">KRISHAN</span>.
+      <section class="w-full px-4 pt-5 pb-[60px] min-[901px]:flex-[0_0_55%] min-[901px]:py-10 min-[901px]:pr-[60px] min-[901px]:pb-[100px] min-[901px]:pl-5">
+        <section class="panel min-h-0 min-[901px]:min-h-[85vh] flex flex-col justify-center py-[30px] px-0 min-[901px]:py-10 border-b-2 border-dashed border-slate-300" id="panel1">
+          <div class="inline-block font-bold text-[0.75rem] px-[10px] py-1 border-2 border-ink bg-pop-cyan shadow-[2px_2px_0px_#121212] w-fit mb-4">LIMITED TIME AVAILABILITY</div>
+          <h1 class="font-display text-[2.4rem] min-[901px]:text-[4rem] leading-[1.1] mb-3">
+            Meet <span class="bg-[linear-gradient(180deg,transparent_65%,#ffe600_65%)]">KRISHAN</span>.
           </h1>
-          <p class="hero-subtitle">
+          <p class="text-[1rem] min-[901px]:text-[1.3rem] font-semibold text-slate-600 mb-[30px]">
             Senior Snack Engineer, BICURIOUSLY-BILINGUAL, and Recovering Serial
             Overthinker.
           </p>
 
-          <div class="quick-specs-grid">
-            <div class="spec-card">
-              <span class="spec-label">Height</span>
-              <strong class="spec-value">6'1" (in boots)</strong>
+          <div class="grid grid-cols-1 min-[901px]:grid-cols-2 gap-[10px] min-[901px]:gap-4 mt-[10px]">
+            <div class="border-[3px] border-ink p-4 bg-white shadow-block rounded-lg">
+              <span class="block text-[0.75rem] uppercase font-bold text-slate-500">Height</span>
+              <strong class="text-[1.15rem] font-bold">6'1" (in boots)</strong>
             </div>
-            <div class="spec-card">
-              <span class="spec-label">Location</span>
-              <strong class="spec-value">AAPKE DIL ME</strong>
+            <div class="border-[3px] border-ink p-4 bg-white shadow-block rounded-lg">
+              <span class="block text-[0.75rem] uppercase font-bold text-slate-500">Location</span>
+              <strong class="text-[1.15rem] font-bold">AAPKE DIL ME</strong>
             </div>
-            <div class="spec-card">
-              <span class="spec-label">Zodiac / Vibe</span>
-              <strong class="spec-value">Virgo Earth / MASTI</strong>
+            <div class="border-[3px] border-ink p-4 bg-white shadow-block rounded-lg">
+              <span class="block text-[0.75rem] uppercase font-bold text-slate-500">Zodiac / Vibe</span>
+              <strong class="text-[1.15rem] font-bold">Virgo Earth / MASTI</strong>
             </div>
-            <div class="spec-card">
-              <span class="spec-label">Communication</span>
-              <strong class="spec-value">Fast Texter (Mostly)</strong>
+            <div class="border-[3px] border-ink p-4 bg-white shadow-block rounded-lg">
+              <span class="block text-[0.75rem] uppercase font-bold text-slate-500">Communication</span>
+              <strong class="text-[1.15rem] font-bold">Fast Texter (Mostly)</strong>
             </div>
-            <div class="spec-card">
-              <span class="spec-label">Love Language</span>
-              <strong class="spec-value"
-                >Explaining the meanings of songs</strong
-              >
+            <div class="border-[3px] border-ink p-4 bg-white shadow-block rounded-lg">
+              <span class="block text-[0.75rem] uppercase font-bold text-slate-500">Love Language</span>
+              <strong class="text-[1.15rem] font-bold">Explaining the meanings of songs</strong>
             </div>
           </div>
         </section>
 
-        <section class="panel panel-2" id="panel2">
-          <div class="badge-pop">DISCLOSURE AGREEMENT</div>
-          <h2 class="section-title">The "Middle of the Day" State</h2>
-          <p class="panel-desc">
+        <section class="panel min-h-0 min-[901px]:min-h-[85vh] flex flex-col justify-center py-[30px] px-0 min-[901px]:py-10 border-b-2 border-dashed border-slate-300" id="panel2">
+          <div class="inline-block font-bold text-[0.75rem] px-[10px] py-1 border-2 border-ink bg-pop-cyan shadow-[2px_2px_0px_#121212] w-fit mb-4">DISCLOSURE AGREEMENT</div>
+          <h2 class="font-display text-[2rem] min-[901px]:text-[2.6rem] leading-[1.1] mb-3">The "Middle of the Day" State</h2>
+          <p class="text-[1.05rem] text-slate-600 mb-2">
             Scroll deeper to shed the high-society façade. Here is where the
             real human starts showing up.
           </p>
 
-          <div class="quirks-container">
-            <div class="quirk-pill" data-tilt>
-              🥑 Making you laugh is the only job i have
-            </div>
-            <div class="quirk-pill" data-tilt>
-              🎧 Listens to every genre of songs
-            </div>
-            <div class="quirk-pill" data-tilt>
-              ☕ I love kids and want a daughter (my princess)
-            </div>
-            <div class="quirk-pill" data-tilt>
-              🐕 Dogs gravitate toward me at parties
-            </div>
+          <div class="flex flex-col gap-3 my-6">
+            <div class="quirk-pill border-2 border-ink bg-white px-5 py-[14px] font-semibold shadow-block rounded-full transition-transform duration-200 cursor-grab hover:-translate-x-[3px] hover:-translate-y-[3px] hover:-rotate-1" data-tilt>🥑 Making you laugh is the only job i have</div>
+            <div class="quirk-pill border-2 border-ink bg-white px-5 py-[14px] font-semibold shadow-block rounded-full transition-transform duration-200 cursor-grab hover:-translate-x-[3px] hover:-translate-y-[3px] hover:-rotate-1" data-tilt>🎧 Listens to every genre of songs</div>
+            <div class="quirk-pill border-2 border-ink bg-white px-5 py-[14px] font-semibold shadow-block rounded-full transition-transform duration-200 cursor-grab hover:-translate-x-[3px] hover:-translate-y-[3px] hover:-rotate-1" data-tilt>☕ I love kids and want a daughter (my princess)</div>
+            <div class="quirk-pill border-2 border-ink bg-white px-5 py-[14px] font-semibold shadow-block rounded-full transition-transform duration-200 cursor-grab hover:-translate-x-[3px] hover:-translate-y-[3px] hover:-rotate-1" data-tilt>🐕 Dogs gravitate toward me at parties</div>
           </div>
 
-          <div class="green-flags-box">
-            <h3>Certified Green Flags 🚩</h3>
-            <ul class="check-list">
-              <li>Bringing snack for my 'snack' and crave taste together.</li>
-              <li>Laughs at your unfunny workplace drama stories.</li>
-              <li>Will gladly kill the spider or relocate it respectfully.</li>
+          <div class="bg-green-50 border-[3px] border-green-600 p-5 rounded-lg shadow-block mt-5">
+            <h3 class="font-display text-[1.2rem]">Certified Green Flags 🚩</h3>
+            <ul class="mt-[10px] space-y-2">
+              <li class="relative pl-7 font-semibold"><span class="absolute left-0 text-green-600 font-black">✓</span>Bringing snack for my 'snack' and crave taste together.</li>
+              <li class="relative pl-7 font-semibold"><span class="absolute left-0 text-green-600 font-black">✓</span>Laughs at your unfunny workplace drama stories.</li>
+              <li class="relative pl-7 font-semibold"><span class="absolute left-0 text-green-600 font-black">✓</span>Will gladly kill the spider or relocate it respectfully.</li>
             </ul>
           </div>
         </section>
 
-        <section class="panel panel-3" id="panel3">
-          <div class="badge-pop alert-badge">WARNING: MAXIMUM CANDOR</div>
-          <h2 class="section-title">Full Vulnerability Mode</h2>
-          <p class="panel-desc">
+        <section class="panel min-h-0 min-[901px]:min-h-[85vh] flex flex-col justify-center py-[30px] px-0 min-[901px]:py-10 border-b-2 border-dashed border-slate-300" id="panel3">
+          <div class="inline-block font-bold text-[0.75rem] px-[10px] py-1 border-2 border-ink bg-pop-pink text-white shadow-[2px_2px_0px_#121212] w-fit mb-4">WARNING: MAXIMUM CANDOR</div>
+          <h2 class="font-display text-[2rem] min-[901px]:text-[2.6rem] leading-[1.1] mb-3">Full Vulnerability Mode</h2>
+          <p class="text-[1.05rem] text-slate-600 mb-2">
             HUHHHHH, zero filters, unbrushed hair, and Sunday afternoon
             lounging.
           </p>
 
-          <div class="dealbreakers-box">
-            <h3>Unnegotiable Dealbreakers:</h3>
-            <div class="dealbreaker-tags">
-              <span class="tag-cross"
-                >Sleeping before saying 'good night bachha'</span
-              >
-              <span class="tag-cross"
-                >Believing Astrology determines credit score</span
-              >
-              <span class="tag-cross">Hating dogs/liking cats</span>
+          <div class="my-5">
+            <h3 class="font-display text-[1.2rem] mb-2">Unnegotiable Dealbreakers:</h3>
+            <div class="flex flex-wrap gap-[10px] mt-[10px]">
+              <span class="inline-block bg-white border-2 border-red-600 text-red-600 font-bold px-3 py-[6px] rounded-lg shadow-[3px_3px_0px_#dc2626]">Sleeping before saying 'good night bachha'</span>
+              <span class="inline-block bg-white border-2 border-red-600 text-red-600 font-bold px-3 py-[6px] rounded-lg shadow-[3px_3px_0px_#dc2626]">Believing Astrology determines credit score</span>
+              <span class="inline-block bg-white border-2 border-red-600 text-red-600 font-bold px-3 py-[6px] rounded-lg shadow-[3px_3px_0px_#dc2626]">Hating dogs/liking cats</span>
             </div>
           </div>
 
-          <div class="testimonials">
-            <h3>References & Testimonials</h3>
-            <div class="review-card">
-              <p class="quote">
-                "BURNT HIMSELF WHILE PROTECTING ME. Rare 10/10."
-              </p>
-              <span class="reviewer">— Aadi (Friend of 7 years)</span>
+          <div class="flex flex-col gap-4 mt-6">
+            <h3 class="font-display text-[1.2rem]">References &amp; Testimonials</h3>
+            <div class="bg-white border-[3px] border-ink p-[18px] shadow-block">
+              <p class="italic font-semibold">"BURNT HIMSELF WHILE PROTECTING ME. Rare 10/10."</p>
+              <span class="block mt-2 text-[0.8rem] font-bold text-pop-purple">— Aadi (Friend of 7 years)</span>
             </div>
-            <div class="review-card">
-              <p class="quote">
-                "Does dishes proactively when visiting my home. Please date him,
-                he's ready."
-              </p>
-              <span class="reviewer">— Mom (Verified Household Owner)</span>
+            <div class="bg-white border-[3px] border-ink p-[18px] shadow-block">
+              <p class="italic font-semibold">"Does dishes proactively when visiting my home. Please date him, he's ready."</p>
+              <span class="block mt-2 text-[0.8rem] font-bold text-pop-purple">— Mom (Verified Household Owner)</span>
             </div>
           </div>
 
-          <!-- Family Page Link -->
-          <div
-            class="family-link-container"
-            style="margin-top: 15px; text-align: center"
-          >
-            <div
-              class="badge-pop"
-              style="background: var(--accent-yellow); color: var(--text-dark)"
-            >
-              CLASSIFIED FILES
-            </div>
-            <a href="family.html" class="btn-family-link">
+          <div class="mt-6 text-center">
+            <div class="inline-block font-bold text-[0.75rem] px-[10px] py-1 border-2 border-ink bg-pop-yellow text-ink shadow-[2px_2px_0px_#121212] mb-4">CLASSIFIED FILES</div>
+            <a href="family.html" class="block w-full p-[18px] font-display text-[1.3rem] text-white bg-pop-purple border-[3px] border-ink shadow-block rounded-lg no-underline transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-blockHover active:translate-x-[3px] active:translate-y-[3px] active:shadow-blockActive">
               👨‍👩‍👧‍👦 View "Soon To Be Family" Docs →
             </a>
           </div>
         </section>
 
-        <!-- Panel 4: Interactive Card-by-Card Deck Quiz (8 Questions) -->
-        <section class="panel panel-4" id="compatibility">
-          <div class="interactive-card quiz-deck-container">
-            <!-- Deck Top Header -->
-            <div class="deck-header">
-              <div class="badge-pop">VIBE CHECK PROTOCOL</div>
-              <span class="step-progress-label" id="stepProgressLabel"
-                >Ready to begin</span
-              >
+        <section class="panel min-h-0 min-[901px]:min-h-[85vh] flex flex-col justify-center py-[30px] px-0 min-[901px]:py-10" id="compatibility">
+          <div class="quiz-deck-container bg-white border-4 border-ink shadow-[8px_8px_0px_#121212] px-[14px] py-5 min-[901px]:p-8 rounded-[20px] relative min-h-[480px] flex flex-col justify-between">
+            <div class="flex justify-between items-center border-b-2 border-dashed border-slate-300 pb-3 mb-[18px]">
+              <div class="inline-block font-bold text-[0.75rem] px-[10px] py-1 border-2 border-ink bg-pop-cyan shadow-[2px_2px_0px_#121212] w-fit">VIBE CHECK PROTOCOL</div>
+              <span class="font-display text-[0.95rem] text-slate-500" id="stepProgressLabel">Ready to begin</span>
             </div>
 
-            <!-- Cards Stack -->
-            <div class="deck-cards-wrapper" id="deckCardsWrapper">
-              <!-- CARD 0: INTRO / HOOK -->
-              <div class="quiz-card card-intro active" data-step="0">
-                <h2 class="card-hero-title">Are We Destined or Cooked? 🧐</h2>
-                <p class="card-hero-subtitle">
+            <div class="relative min-h-[330px] grid" id="deckCardsWrapper">
+              <div class="quiz-card active flex flex-col items-center text-center [grid-area:1/1] opacity-0 invisible translate-x-10 scale-[0.98] transition-[opacity,transform,visibility] duration-[350ms] ease-[cubic-bezier(0.2,0.9,0.4,1)] pointer-events-none z-[1] [&.active]:opacity-100 [&.active]:visible [&.active]:translate-x-0 [&.active]:scale-100 [&.active]:pointer-events-auto [&.active]:z-[2]" data-step="0">
+                <h2 class="font-display text-[1.6rem] min-[901px]:text-[2.1rem] mb-[10px] leading-[1.2]">Are We Destined or Cooked? 🧐</h2>
+                <p class="text-[0.95rem] min-[901px]:text-[1.05rem] font-semibold text-slate-600 max-w-[480px] mx-auto mb-5">
                   Find out our real-life compatibility before you text me. 8
                   quick scenarios. High stakes. Zero filters.
                 </p>
-                <div class="intro-perks">
-                  <div class="perk-item">
-                    ⚡ 60%+ unlocks WhatsApp date confirmation
-                  </div>
-                  <div class="perk-item">
-                    💀 Sub-60% receives "Better luck next life"
-                  </div>
+                <div class="flex flex-col gap-[10px] mb-[25px] w-full">
+                  <div class="bg-slate-50 border-2 border-ink px-[14px] py-[10px] font-bold rounded-lg shadow-[2px_2px_0px_#121212]">⚡ 60%+ unlocks WhatsApp date confirmation</div>
+                  <div class="bg-slate-50 border-2 border-ink px-[14px] py-[10px] font-bold rounded-lg shadow-[2px_2px_0px_#121212]">💀 Sub-60% receives "Better luck next life"</div>
                 </div>
-                <button type="button" class="btn-deck-action" id="startQuizBtn">
+                <button type="button" class="w-full max-w-[320px] p-4 font-display text-[1.25rem] bg-pop-yellow border-[3px] border-ink shadow-block cursor-pointer rounded-lg transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-blockHover" id="startQuizBtn">
                   Take The Quiz 🚀
                 </button>
               </div>
 
-              <!-- CARD 1: QUESTION 1 -->
-              <div class="quiz-card" data-step="1">
-                <span class="q-badge">Question 1 of 8</span>
-                <h3 class="q-heading">Ideal First Date Scenario?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="98">
-                    ☕ Chai stall, spicy street food & non-stop gossip
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="85">
-                    🌌 Holding hands watching stars with lofi
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="92">
-                    😂 Laughing together until our stomachs hurt
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="20">
-                    🏃 Run a 10K marathon at 6:00 AM
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 2: QUESTION 2 -->
-              <div class="quiz-card" data-step="2">
-                <span class="q-badge">Question 2 of 8</span>
-                <h3 class="q-heading">Gol Gappe & Food Philosophy?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="100">
-                    🔥 Extra theekha pani + mandatory sukha puri
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="80">
-                    🍕 Bringing snacks for two just to share taste
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="40">
-                    🥗 Bland salad only, no chatpata cravings
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="40">
-                    💖 Will eat however you want Kucchu Puchu
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 3: QUESTION 3 -->
-              <div class="quiz-card" data-step="3">
-                <span class="q-badge">Question 3 of 8</span>
-                <h3 class="q-heading">The Animal Kingdom Verdict?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="100">
-                    🐕 Dogs are priority babies at every event
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="50">
-                    🐾 Cute from afar, respectful distance
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="15">
-                    🚫 Hating dogs / liking cats exclusively
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="68">
-                    💁🏻 Dogs are cute , so are cats
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 4: QUESTION 4 -->
-              <div class="quiz-card" data-step="4">
-                <span class="q-badge">Question 4 of 8</span>
-                <h3 class="q-heading">Night Routine Protocol?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="69">
-                    🌙 Saying 'good night bachha' without fail
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="75">
-                    🎧 Late night music talks & reels dump
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="20">
-                    👻 Sleeping mid-convo with zero warning
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="100">
-                    🤗 Asking about each others day, and Bitching
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 5: QUESTION 5 -->
-              <div class="quiz-card" data-step="5">
-                <span class="q-badge">Question 5 of 8</span>
-                <h3 class="q-heading">
-                  When Weekend Plans Cancel Last Minute?
-                </h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="68">
-                    🛋️ Instant cozy movie night & ordering late desserts
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="80">
-                    🚗 Spontaneous night drive to find tea stalls
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="30">
-                    😤 Pout and ruin the rest of the weekend
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="100">
-                    💃 Dancing and cookin together
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 6: QUESTION 6 -->
-              <div class="quiz-card" data-step="6">
-                <span class="q-badge">Question 6 of 8</span>
-                <h3 class="q-heading">3 AM Unhinged Meme Protocol?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="100">
-                    📱 Spam my DMs instantly with zero context
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="75">
-                    💾 Save it to show me in person tomorrow
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="20">
-                    😴 Go to sleep like a normal adult
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="30">
-                    😩 Send funny couple reels saying "us"
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 7: QUESTION 7 -->
-              <div class="quiz-card" data-step="7">
-                <span class="q-badge">Question 7 of 8</span>
-                <h3 class="q-heading">When The Existential Dread Hits?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="86">
-                    🌌 Stare at the ceiling and talk about the universe
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="85">
-                    🤡 Make a concerningly dark joke and move on
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="15">
-                    🧱 Shut down entirely and push everyone away
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="100">
-                    🫶 Talk about it with me
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 8: QUESTION 8 -->
-              <div class="quiz-card" data-step="8">
-                <span class="q-badge">Question 8 of 8</span>
-                <h3 class="q-heading">Your Core Philosophy on Love?</h3>
-                <div class="quiz-options">
-                  <button type="button" class="quiz-btn" data-score="100">
-                    🏗️ It’s a daily choice to build a safe, peaceful space
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="80">
-                    🌪️ It’s spontaneous, chaotic energy and endless fun
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="20">
-                    🎬 If it isn't effortless like a movie, I'm out
-                  </button>
-                  <button type="button" class="quiz-btn" data-score="30">
-                    ☺️ If It’s youuu its perfect
-                  </button>
-                </div>
-              </div>
-
-              <!-- CARD 9: FINAL RESULT CARD -->
-              <div class="quiz-card card-results" data-step="9">
-                <h2 class="card-hero-title">Calculation Complete ✨</h2>
-
-                <div class="quiz-result">
-                  <div class="score-display">
-                    <span class="score-number" id="scoreNumber">--</span>%
+              <div class="quiz-card card-results flex flex-col items-center text-center [grid-area:1/1] opacity-0 invisible translate-x-10 scale-[0.98] transition-[opacity,transform,visibility] duration-[350ms] ease-[cubic-bezier(0.2,0.9,0.4,1)] pointer-events-none z-[1] [&.active]:opacity-100 [&.active]:visible [&.active]:translate-x-0 [&.active]:scale-100 [&.active]:pointer-events-auto [&.active]:z-[2]" data-step="9">
+                <h2 class="font-display text-[1.6rem] min-[901px]:text-[2.1rem] mb-[10px] leading-[1.2]">Calculation Complete ✨</h2>
+                <div class="my-5 p-5 border-[3px] border-dashed border-ink flex items-center gap-5 rounded-lg bg-neutral-50 w-full">
+                  <div class="font-display text-[2.2rem] min-[901px]:text-[3rem] leading-none text-pop-pink">
+                    <span class="inline" id="scoreNumber">--</span>%
                   </div>
-                  <div class="verdict-container">
-                    <p class="score-verdict" id="scoreVerdict">
+                  <div class="flex flex-col gap-1 text-left">
+                    <p class="font-bold text-[1.05rem]" id="scoreVerdict">
                       Computing final synergy...
                     </p>
-                    <span class="score-subtext" id="scoreSubtext">
-                      Result verified
-                    </span>
+                    <span class="text-[0.8rem] font-bold text-slate-500" id="scoreSubtext">Result verified</span>
                   </div>
                 </div>
-
-                <!-- Restored Standard Action Button -->
-                <button type="button" class="btn-match" id="matchBtn">
+                <button type="button" class="w-full p-[18px] font-display text-[1.3rem] text-white bg-pop-pink border-[3px] border-ink shadow-block cursor-pointer rounded-lg transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-blockHover mb-[14px] [&.pass]:!bg-pop-green [&.fail]:!bg-red-500" id="matchBtn">
                   🚀 Swipe Right / Lock In Date
                 </button>
-
-                <button type="button" class="btn-retake" id="retakeBtn">
+                <button type="button" class="bg-transparent border-none font-bold text-[0.95rem] underline cursor-pointer text-slate-500" id="retakeBtn">
                   🔄 Retake Quiz
                 </button>
               </div>
             </div>
 
-            <!-- Bottom Navigation Bar (Cards 1-8) -->
             <div
-              class="deck-nav-controls"
+              class="hidden justify-between items-center gap-3 mt-5 pt-[15px] border-t-2 border-dashed border-slate-300"
               id="deckNavControls"
-              style="display: none"
             >
-              <button type="button" class="btn-deck-nav prev" id="prevCardBtn">
+              <button type="button" class="hidden px-5 py-[10px] font-display text-[1rem] bg-white border-2 border-ink shadow-[3px_3px_0px_#121212] cursor-pointer rounded-lg transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-[5px_5px_0px_#121212]" id="prevCardBtn">
                 ← Back
               </button>
               <button
                 type="button"
-                class="btn-deck-nav next"
+                class="px-5 py-[10px] font-display text-[1rem] bg-pop-cyan border-2 border-ink shadow-[3px_3px_0px_#121212] cursor-pointer rounded-lg transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:shadow-[5px_5px_0px_#121212] ml-auto disabled:bg-slate-200 disabled:text-slate-400 disabled:cursor-not-allowed disabled:shadow-none"
                 id="nextCardBtn"
                 disabled
               >
@@ -488,132 +275,432 @@
       </section>
     </main>
 
-    <!-- Drift Wall Showcase (Expanded Grid) -->
-    <section class="drift-wall-container" id="driftWallContainer">
-      <div class="drift-wall-header">
-        <span class="badge-pop">PHOTO WALL</span>
-        <h2>The Drift Wall</h2>
-        <p>Move your mouse around to see your cutie.</p>
+    <section id="krishanDossierSection" aria-label="Interactive Dating Dossier" class="relative w-full bg-obsidian text-main font-ui overflow-x-clip z-[5] antialiased [--active-accent:#38bdf8] [&.is-section-active_.fullbleed-bg-canvas]:opacity-100 [&.is-section-active_.bg-vignette]:opacity-100 [&.is-section-active_.grain-overlay]:opacity-[0.035] [&.is-hud-visible_.system-hud]:opacity-100 [&.is-hud-visible_.system-hud]:pointer-events-auto [&.is-hud-visible_.system-hud]:translate-y-0">
+      <canvas
+        id="bgStopMotionCanvas"
+        class="fixed inset-0 w-screen h-screen h-svh z-0 block pointer-events-none opacity-0 transition-opacity duration-[350ms]"
+        aria-hidden="true"
+      ></canvas>
+      <div class="fixed inset-0 z-[1] pointer-events-none opacity-0 transition-opacity duration-[350ms] bg-[linear-gradient(180deg,rgba(9,10,13,0.72)_0%,rgba(9,10,13,0.25)_38%,rgba(9,10,13,0.15)_68%,rgba(9,10,13,0.65)_100%),radial-gradient(circle_at_50%_62%,transparent_25%,rgba(9,10,13,0.55)_100%)]" aria-hidden="true"></div>
+      <div class="fixed inset-0 z-[2] pointer-events-none opacity-0 transition-opacity duration-[350ms] [background-image:radial-gradient(#fff_1px,transparent_0)] [background-size:4px_4px]" aria-hidden="true"></div>
+
+      <div class="system-hud fixed top-16 left-0 right-0 z-[55] bg-[rgba(9,10,13,0.82)] backdrop-blur-[14px] border-y border-white/10 opacity-0 pointer-events-none -translate-y-2 transition-[opacity,transform] duration-[250ms]" id="dossierHud">
+        <div class="max-w-[820px] mx-auto px-[14px] py-[10px] flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="w-2 h-2 rounded-full bg-[var(--active-accent)] shadow-[0_0_10px_var(--active-accent)] animate-rec-pulse shrink-0 transition-[background-color,box-shadow] duration-[250ms]"></span>
+            <div class="flex flex-col leading-[1.05] min-w-0">
+              <span class="font-dossier text-[13px] tracking-[0.04em] text-main">KRISHAN.EXE</span>
+              <span id="hudBeat" class="font-mono text-[10px] font-bold text-[var(--active-accent)] tracking-[0.06em] whitespace-nowrap overflow-hidden text-ellipsis transition-colors duration-[250ms]">01_WAKE_UP</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <span id="hudFrame" class="font-mono text-[10px] font-bold px-2 py-[5px] rounded-md bg-white/[0.07] border border-white/[0.14] text-[#e2e4ea] tabular-nums">001 / 120</span>
+            <button id="toggleFacePanelBtn" type="button" class="appearance-none border-none rounded-lg px-[10px] py-[6px] bg-lime text-obsidian font-mono text-[10px] font-extrabold uppercase tracking-[0.05em] cursor-pointer inline-flex items-center gap-[5px] transition-transform duration-150 active:scale-[0.94]">
+              <svg
+                class="w-[13px] h-[13px]"
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle class="fill-none stroke-current" cx="12" cy="8" r="4" />
+                <path class="fill-none stroke-current" d="M5 20a7 7 0 0 1 14 0" />
+              </svg>
+              <span id="faceBtnLabel">Swap Face</span>
+            </button>
+            <input
+              id="faceUploadInput"
+              type="file"
+              accept="image/*"
+              class="sr-only"
+            />
+          </div>
+        </div>
+        <div class="h-[3px] w-full bg-white/[0.08] overflow-hidden">
+          <div id="hudProgressFill" class="h-full w-full bg-[linear-gradient(90deg,#38bdf8,#ff5c5c,#f5b041,#d9ff43,#fb7185)] origin-left scale-x-0 will-change-transform"></div>
+        </div>
       </div>
 
-      <div class="drift-stage">
-        <div class="drift-board" id="driftBoard">
-          <!-- Row 1 -->
-          <div class="drift-row">
-            <div class="drift-cell">
-              <img src="images/pic1.jpg" alt="Photo" />
+      <div
+        id="facePopover"
+        class="fixed top-[120px] right-3 z-[80] w-[min(92vw,290px)] bg-[rgba(15,17,23,0.96)] backdrop-blur-[18px] border border-[rgba(217,255,67,0.45)] rounded-2xl p-[14px] shadow-[0_24px_60px_rgba(0,0,0,0.8)] opacity-0 translate-y-[-8px] scale-[0.96] pointer-events-none transition-[opacity,transform] duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-open]:opacity-100 [&.is-open]:translate-y-0 [&.is-open]:scale-100 [&.is-open]:pointer-events-auto"
+        role="dialog"
+        aria-label="Swap Face Controls"
+      >
+        <div class="flex justify-between items-center mb-[10px]">
+          <span class="font-mono text-[10px] font-bold tracking-[0.08em] text-lime">FACE_SWAP // ALIGN</span>
+          <button
+            id="closeFacePopover"
+            type="button"
+            class="bg-transparent border-none text-muted text-[18px] leading-none cursor-pointer px-[6px] py-[2px]"
+            aria-label="Close"
+          >
+            &times;
+          </button>
+        </div>
+
+        <label for="faceUploadInput" class="flex items-center justify-center gap-[7px] w-full px-3 py-[10px] mb-3 rounded-[10px] bg-white/[0.08] border border-dashed border-[rgba(217,255,67,0.5)] text-main font-mono text-[11px] font-bold cursor-pointer">
+          <svg
+            class="w-[14px] h-[14px]"
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path class="fill-none stroke-current" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline class="fill-none stroke-current" points="17 8 12 3 7 8" />
+            <line class="fill-none stroke-current" x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          <span class="inline" id="uploadFaceText">Upload Selfie / Photo</span>
+        </label>
+
+        <div id="faceSlidersWrap" class="flex flex-col gap-[10px] transition-opacity duration-200 [&.is-disabled]:opacity-40 [&.is-disabled]:pointer-events-none">
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between font-mono text-[10px] text-muted">
+              <span class="inline">ZOOM</span><span class="inline" id="zoomVal">1.15x</span>
             </div>
-            <div class="drift-cell">
-              <img src="images/pic2.jpg" alt="Photo" />
+            <input
+              id="faceZoom"
+              type="range"
+              min="0.8"
+              max="2.6"
+              step="0.05"
+              value="1.15"
+              class="appearance-none w-full h-1 rounded-full bg-white/[0.18] outline-none [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-lime [&::-webkit-slider-thumb]:border-2 [&::-webkit-slider-thumb]:border-obsidian [&::-webkit-slider-thumb]:cursor-pointer"
+            />
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between font-mono text-[10px] text-muted">
+              <span class="inline">PAN X</span><span class="inline" id="panXVal">0px</span>
             </div>
-            <div class="drift-cell">
-              <img src="images/pic3.jpg" alt="Photo" />
+            <input
+              id="facePanX"
+              type="range"
+              min="-40"
+              max="40"
+              step="1"
+              value="0"
+              class="appearance-none w-full h-1 rounded-full bg-white/[0.18] outline-none [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-lime [&::-webkit-slider-thumb]:border-2 [&::-webkit-slider-thumb]:border-obsidian [&::-webkit-slider-thumb]:cursor-pointer"
+            />
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between font-mono text-[10px] text-muted">
+              <span class="inline">PAN Y</span><span class="inline" id="panYVal">0px</span>
             </div>
-            <div class="drift-cell">
-              <img src="images/pic4.jpg" alt="Photo" />
+            <input
+              id="facePanY"
+              type="range"
+              min="-40"
+              max="40"
+              step="1"
+              value="0"
+              class="appearance-none w-full h-1 rounded-full bg-white/[0.18] outline-none [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-4 [&::-webkit-slider-thumb]:h-4 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-lime [&::-webkit-slider-thumb]:border-2 [&::-webkit-slider-thumb]:border-obsidian [&::-webkit-slider-thumb]:cursor-pointer"
+            />
+          </div>
+          <button id="resetFaceBtn" type="button" class="w-full mt-[2px] px-[10px] py-[7px] rounded-lg bg-[rgba(255,92,92,0.14)] border border-[rgba(255,92,92,0.4)] text-[#ff8a8a] font-mono text-[10px] font-bold cursor-pointer">
+            Remove Photo (Use Default)
+          </button>
+        </div>
+      </div>
+
+      <div class="relative z-10 w-full">
+        <section
+          id="storyTrack"
+          class="relative h-[560svh] w-full"
+          aria-label="Full-bleed stop-motion dating story"
+        >
+          <div class="sticky top-0 h-svh w-full flex flex-col justify-between pt-[118px] px-0 pb-[max(18px,env(safe-area-inset-bottom,18px))] pointer-events-none overflow-hidden">
+            <div class="relative w-full text-center px-[18px] pt-2 flex flex-col items-center gap-2">
+              <div class="absolute top-[10px] left-0 right-0 overflow-hidden pointer-events-none -z-[1] opacity-[0.22]" aria-hidden="true">
+                <div class="font-dossier text-[clamp(2.6rem,12vw,4.8rem)] leading-[0.92] whitespace-nowrap text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,0.35)] will-change-transform tracking-[0.02em]" id="marqueeTop">
+                  KRISHAN.EXE &bull; KRISHAN.EXE &bull; KRISHAN.EXE
+                </div>
+                <div class="font-dossier text-[clamp(2.6rem,12vw,4.8rem)] leading-[0.92] whitespace-nowrap text-transparent [-webkit-text-stroke:1px_rgba(255,255,255,0.35)] will-change-transform tracking-[0.02em]" id="marqueeBottom">
+                  DATE PROTOCOL &bull; DATE PROTOCOL &bull; DATE PROTOCOL
+                </div>
+              </div>
+
+              <div class="relative w-full max-w-[560px] min-h-[78px] flex items-center justify-center">
+                <div class="story-headline is-active absolute inset-0 flex flex-col items-center justify-center opacity-0 translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [text-shadow:0_6px_26px_rgba(0,0,0,0.75)] [&.is-active]:opacity-100 [&.is-active]:translate-y-0 [&.is-active]:scale-100" data-beat="0">
+                  <h2 class="font-dossier text-[clamp(1.75rem,8.2vw,3.1rem)] leading-[1.02] tracking-[-0.01em] text-main">Waking up for this date</h2>
+                  <p class="font-mono text-[clamp(11px,3vw,12.5px)] text-[#d1d5e0] mt-[6px] tracking-[0.03em]">Cozy pajamas &bull; Messy curls &bull; Alarm ignored</p>
+                </div>
+                <div class="story-headline absolute inset-0 flex flex-col items-center justify-center opacity-0 translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [text-shadow:0_6px_26px_rgba(0,0,0,0.75)] [&.is-active]:opacity-100 [&.is-active]:translate-y-0 [&.is-active]:scale-100" data-beat="1">
+                  <h2 class="font-dossier text-[clamp(1.75rem,8.2vw,3.1rem)] leading-[1.02] tracking-[-0.01em] text-main">Always on time... mostly</h2>
+                  <p class="font-mono text-[clamp(11px,3vw,12.5px)] text-[#d1d5e0] mt-[6px] tracking-[0.03em]">Half-ready jacket flying in &bull; Panic mode active</p>
+                </div>
+                <div class="story-headline absolute inset-0 flex flex-col items-center justify-center opacity-0 translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [text-shadow:0_6px_26px_rgba(0,0,0,0.75)] [&.is-active]:opacity-100 [&.is-active]:translate-y-0 [&.is-active]:scale-100" data-beat="2">
+                  <h2 class="font-dossier text-[clamp(1.75rem,8.2vw,3.1rem)] leading-[1.02] tracking-[-0.01em] text-main">Sprinting through traffic</h2>
+                  <p class="font-mono text-[clamp(11px,3vw,12.5px)] text-[#d1d5e0] mt-[6px] tracking-[0.03em]">Full streetwear &bull; Scarf flapping &bull; 132 BPM</p>
+                </div>
+                <div class="story-headline absolute inset-0 flex flex-col items-center justify-center opacity-0 translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [text-shadow:0_6px_26px_rgba(0,0,0,0.75)] [&.is-active]:opacity-100 [&.is-active]:translate-y-0 [&.is-active]:scale-100" data-beat="3">
+                  <h2 class="font-dossier text-[clamp(1.75rem,8.2vw,3.1rem)] leading-[1.02] tracking-[-0.01em] text-main">Made it to the table</h2>
+                  <p class="font-mono text-[clamp(11px,3vw,12.5px)] text-[#d1d5e0] mt-[6px] tracking-[0.03em]">
+                    Neatly zipped up &bull; Hot coffee &bull; Playing it cool
+                  </p>
+                </div>
+                <div class="story-headline absolute inset-0 flex flex-col items-center justify-center opacity-0 translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-[350ms] ease-[cubic-bezier(0.22,1,0.36,1)] [text-shadow:0_6px_26px_rgba(0,0,0,0.75)] [&.is-active]:opacity-100 [&.is-active]:translate-y-0 [&.is-active]:scale-100" data-beat="4">
+                  <h2 class="font-dossier text-[clamp(1.75rem,8.2vw,3.1rem)] leading-[1.02] tracking-[-0.01em] text-main">Brought you flowers</h2>
+                  <p class="font-mono text-[clamp(11px,3vw,12.5px)] text-[#d1d5e0] mt-[6px] tracking-[0.03em]">Tailored blazer &bull; Pocket square &bull; Ready</p>
+                </div>
+              </div>
             </div>
-            <div class="drift-cell">
-              <img src="images/casual.png" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic1.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic2.jpg" alt="Photo" />
+
+            <div class="w-full flex flex-col items-center gap-2 px-4">
+              <div id="swapFlowBadge" class="font-mono text-[9.5px] font-bold tracking-[0.08em] px-[11px] py-1 rounded-full bg-[rgba(9,10,13,0.72)] border border-white/[0.14] text-[var(--active-accent)] backdrop-blur-[8px]">
+                SWIPE UP FOR L&rarr;R OUTFIT SWAP
+              </div>
+              <div class="flex items-center gap-[7px] px-3 py-[5px] rounded-full bg-[rgba(9,10,13,0.65)] border border-white/[0.12]">
+                <span class="scene-pip is-active h-[5px] w-[5px] rounded-full bg-white/30 transition-all duration-[250ms] [&.is-active]:w-5 [&.is-active]:bg-[var(--active-accent)] [&.is-active]:shadow-[0_0_8px_var(--active-accent)]"></span>
+                <span class="scene-pip h-[5px] w-[5px] rounded-full bg-white/30 transition-all duration-[250ms] [&.is-active]:w-5 [&.is-active]:bg-[var(--active-accent)] [&.is-active]:shadow-[0_0_8px_var(--active-accent)]"></span>
+                <span class="scene-pip h-[5px] w-[5px] rounded-full bg-white/30 transition-all duration-[250ms] [&.is-active]:w-5 [&.is-active]:bg-[var(--active-accent)] [&.is-active]:shadow-[0_0_8px_var(--active-accent)]"></span>
+                <span class="scene-pip h-[5px] w-[5px] rounded-full bg-white/30 transition-all duration-[250ms] [&.is-active]:w-5 [&.is-active]:bg-[var(--active-accent)] [&.is-active]:shadow-[0_0_8px_var(--active-accent)]"></span>
+                <span class="scene-pip h-[5px] w-[5px] rounded-full bg-white/30 transition-all duration-[250ms] [&.is-active]:w-5 [&.is-active]:bg-[var(--active-accent)] [&.is-active]:shadow-[0_0_8px_var(--active-accent)]"></span>
+              </div>
             </div>
           </div>
 
-          <!-- Row 2 -->
-          <div class="drift-row offset-1">
-            <div class="drift-cell">
-              <img src="images/casual.png" alt="Photo" />
+          <div class="absolute inset-0 pointer-events-none z-[12] hidden min-[1024px]:block" aria-hidden="true">
+            <div class="side-prompt-card absolute w-[clamp(235px,22vw,300px)] bg-[rgba(17,19,25,0.9)] backdrop-blur-[14px] border border-white/[0.16] border-l-[3px] border-l-lime rounded-2xl px-4 py-[15px] shadow-[0_20px_45px_rgba(0,0,0,0.55)] opacity-0 -translate-x-[34px] translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform top-[16%] left-[max(20px,3vw)] [&.is-visible]:opacity-100 [&.is-visible]:translate-x-0 [&.is-visible]:translate-y-0 [&.is-visible]:scale-100">
+              <span class="font-mono text-[10px] font-bold tracking-[0.08em] uppercase text-lime mb-[6px] block">PROMPT // WE'LL GET ALONG IF</span>
+              <p class="font-ui text-[13.5px] font-semibold leading-[1.45] text-main">
+                You appreciate hot momos, extra teekha gol gappe, and zero drama
+                over who picks the playlist.
+              </p>
             </div>
-            <div class="drift-cell">
-              <img src="images/pic3.jpg" alt="Photo" />
+
+            <div class="side-prompt-card absolute w-[clamp(235px,22vw,300px)] bg-[rgba(17,19,25,0.9)] backdrop-blur-[14px] border border-white/[0.16] border-l-[3px] border-l-sky rounded-2xl px-4 py-[15px] shadow-[0_20px_45px_rgba(0,0,0,0.55)] opacity-0 translate-x-[34px] translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform top-[44%] right-[max(20px,3vw)] [&.is-visible]:opacity-100 [&.is-visible]:translate-x-0 [&.is-visible]:translate-y-0 [&.is-visible]:scale-100">
+              <span class="font-mono text-[10px] font-bold tracking-[0.08em] uppercase text-sky mb-[6px] block">RANDOM FACT // 02</span>
+              <p class="font-ui text-[13.5px] font-semibold leading-[1.45] text-main">
+                I build retro pixel desktop pets and virtual mice in Python—and
+                still proactively do the dishes.
+              </p>
             </div>
-            <div class="drift-cell">
-              <img src="images/pic1.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/formal.png" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic2.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic3.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/casual.png" alt="Photo" />
+
+            <div class="side-prompt-card absolute w-[clamp(235px,22vw,300px)] bg-[rgba(17,19,25,0.9)] backdrop-blur-[14px] border border-white/[0.16] border-l-[3px] border-l-lime rounded-2xl px-4 py-[15px] shadow-[0_20px_45px_rgba(0,0,0,0.55)] opacity-0 -translate-x-[34px] translate-y-[18px] scale-[0.96] transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform top-[72%] left-[max(20px,3vw)] [&.is-visible]:opacity-100 [&.is-visible]:translate-x-0 [&.is-visible]:translate-y-0 [&.is-visible]:scale-100">
+              <span class="font-mono text-[10px] font-bold tracking-[0.08em] uppercase text-lime mb-[6px] block">PROMPT // GREEN FLAG CHECK</span>
+              <p class="font-ui text-[13.5px] font-semibold leading-[1.45] text-main">
+                Every friendly street dog in Dehradun gets greeted first, and
+                Kishore Kumar tracks are always queued.
+              </p>
             </div>
           </div>
+        </section>
 
-          <!-- Row 3 -->
-          <div class="drift-row offset-2">
-            <div class="drift-cell">
-              <img src="images/pic4.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/casual.png" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic1.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic2.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic3.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic4.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic1.jpg" alt="Photo" />
-            </div>
-          </div>
+        <div class="relative z-[15] bg-[linear-gradient(180deg,rgba(9,10,13,0)_0%,rgba(9,10,13,0.92)_90px,#090a0d_220px,#090a0d_100%)] pt-24 px-4 pb-[max(72px,env(safe-area-inset-bottom,72px))]">
+          <div class="max-w-[600px] mx-auto flex flex-col gap-11">
+            <section id="secGreenFlags" class="block">
+              <div class="mb-4">
+                <span class="font-mono text-[10.5px] font-bold tracking-[0.12em] text-lime uppercase mb-[6px] block">FILE_01 // CANDIDATE_OVERVIEW</span>
+                <h2 class="font-dossier text-[clamp(1.65rem,7vw,2.3rem)] leading-[1.05] tracking-[-0.01em]">Green Flags &amp; Specs</h2>
+              </div>
 
-          <!-- Row 4 -->
-          <div class="drift-row offset-3">
-            <div class="drift-cell">
-              <img src="images/pic2.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic3.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/casual.png" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic1.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic4.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic2.jpg" alt="Photo" />
-            </div>
-            <div class="drift-cell">
-              <img src="images/pic3.jpg" alt="Photo" />
-            </div>
+              <div class="bg-solid border border-white/[0.14] rounded-[20px] px-[18px] py-5 shadow-[0_20px_50px_rgba(0,0,0,0.55)]">
+                <div class="flex flex-col gap-[14px]">
+                  <div class="pb-[14px] border-b border-dashed border-white/10 flex flex-col gap-[5px] last:pb-0 last:border-b-0">
+                    <span class="font-mono text-[10px] font-bold tracking-[0.08em] text-sky uppercase">Base Location</span>
+                    <p class="text-[14.5px] leading-[1.5] text-main">
+                      <span class="redact-bar relative inline-block px-1 rounded-[3px] overflow-hidden align-bottom after:content-[''] after:absolute after:inset-0 after:bg-black after:border after:border-white/[0.18] after:origin-right after:scale-x-100 after:transition-transform after:duration-[650ms] after:ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-revealed]:after:scale-x-0">Dehradun</span> — available for
+                      spontaneous momo &amp; gol gappe runs on short notice.
+                    </p>
+                  </div>
+                  <div class="pb-[14px] border-b border-dashed border-white/10 flex flex-col gap-[5px] last:pb-0 last:border-b-0">
+                    <span class="font-mono text-[10px] font-bold tracking-[0.08em] text-sky uppercase">Core Feature</span>
+                    <p class="text-[14.5px] leading-[1.5] text-main">
+                      Will build a
+                      <span class="redact-bar relative inline-block px-1 rounded-[3px] overflow-hidden align-bottom after:content-[''] after:absolute after:inset-0 after:bg-black after:border after:border-white/[0.18] after:origin-right after:scale-x-100 after:transition-transform after:duration-[650ms] after:ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-revealed]:after:scale-x-0">Python desktop cat &amp; direct ads</span>, yet still remembers to
+                      <span class="redact-bar relative inline-block px-1 rounded-[3px] overflow-hidden align-bottom after:content-[''] after:absolute after:inset-0 after:bg-black after:border after:border-white/[0.18] after:origin-right after:scale-x-100 after:transition-transform after:duration-[650ms] after:ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-revealed]:after:scale-x-0">proactively do the dishes</span>.
+                    </p>
+                  </div>
+                  <div class="pb-[14px] border-b border-dashed border-white/10 flex flex-col gap-[5px] last:pb-0 last:border-b-0">
+                    <span class="font-mono text-[10px] font-bold tracking-[0.08em] text-sky uppercase">Audio &amp; Vibe</span>
+                    <p class="text-[14.5px] leading-[1.5] text-main">
+                      Queued with
+                      <span class="redact-bar relative inline-block px-1 rounded-[3px] overflow-hidden align-bottom after:content-[''] after:absolute after:inset-0 after:bg-black after:border after:border-white/[0.18] after:origin-right after:scale-x-100 after:transition-transform after:duration-[650ms] after:ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-revealed]:after:scale-x-0">Kishore Kumar whistling tracks</span>
+                      for scenic mountain drives.
+                    </p>
+                  </div>
+                  <div class="pb-[14px] border-b border-dashed border-white/10 flex flex-col gap-[5px] last:pb-0 last:border-b-0">
+                    <span class="font-mono text-[10px] font-bold tracking-[0.08em] text-sky uppercase">Known Flaw</span>
+                    <p class="text-[14.5px] leading-[1.5] text-main">
+                      <span class="redact-bar relative inline-block px-1 rounded-[3px] overflow-hidden align-bottom after:content-[''] after:absolute after:inset-0 after:bg-black after:border after:border-white/[0.18] after:origin-right after:scale-x-100 after:transition-transform after:duration-[650ms] after:ease-[cubic-bezier(0.22,1,0.36,1)] [&.is-revealed]:after:scale-x-0">Will definitely try to pet every stray dog</span>
+                      we walk past. Budget an extra 20 minutes.
+                    </p>
+                  </div>
+                </div>
+                <div class="font-mono text-[10px] text-muted mt-[14px] flex justify-between items-center">
+                  <span class="inline">DECLASSIFICATION: SCROLL-TRIGGERED</span>
+                  <span class="inline text-[#d9ff43]">CLEARANCE: GRANTED</span>
+                </div>
+              </div>
+            </section>
+
+            <section id="secDateSelector" class="block">
+              <div class="mb-4">
+                <span class="font-mono text-[10.5px] font-bold tracking-[0.12em] text-lime uppercase mb-[6px] block">FILE_02 // FIRST_DATE_PROTOCOL</span>
+                <h2 class="font-dossier text-[clamp(1.65rem,7vw,2.3rem)] leading-[1.05] tracking-[-0.01em]">Confirm First Date</h2>
+              </div>
+
+              <div class="bg-solid border border-lime/[0.32] rounded-[22px] px-[18px] py-6 shadow-[0_24px_60px_rgba(0,0,0,0.65)]">
+                <div class="mb-5">
+                  <div class="flex justify-between items-center font-mono text-[10.5px] font-bold tracking-[0.08em] text-muted uppercase mb-[9px]">
+                    <span class="text-lime">01 // Pick a vibe</span><span>REQUIRED</span>
+                  </div>
+                  <div class="flex flex-col gap-2" id="vibeGroup">
+                    <button
+                      type="button"
+                      class="opt-btn is-selected appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[13.5px] font-semibold px-[14px] py-[11px] rounded-xl cursor-pointer text-left transition-all duration-[180ms] flex justify-between items-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Street Food Crawl (momos + gol gappe)"
+                    >
+                      <span class="inline">Street Food Crawl</span><span class="font-mono text-[9.5px] opacity-[0.72]">HIGH_ROI</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="opt-btn appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[13.5px] font-semibold px-[14px] py-[11px] rounded-xl cursor-pointer text-left transition-all duration-[180ms] flex justify-between items-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Mountain Drive + Kishore Kumar"
+                    >
+                      <span class="inline">Mountain Drive + Kishore Kumar</span><span class="font-mono text-[9.5px] opacity-[0.72]">SCENIC</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="opt-btn appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[13.5px] font-semibold px-[14px] py-[11px] rounded-xl cursor-pointer text-left transition-all duration-[180ms] flex justify-between items-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Late-Night Fries & Yapping"
+                    >
+                      <span class="inline">Late-Night Fries &amp; Yapping</span><span class="font-mono text-[9.5px] opacity-[0.72]">CLASSIC</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="mb-5">
+                  <div class="flex justify-between items-center font-mono text-[10.5px] font-bold tracking-[0.08em] text-muted uppercase mb-[9px]">
+                    <span class="text-lime">02 // Pick a pace</span>
+                  </div>
+                  <div class="flex flex-wrap gap-2" id="paceGroup">
+                    <button
+                      type="button"
+                      class="opt-btn is-selected appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[12.5px] font-semibold px-3 py-[10px] rounded-xl cursor-pointer transition-all duration-[180ms] flex flex-1 basis-auto justify-center items-center text-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Low-Key & Chill"
+                    >
+                      Low-Key &amp; Chill
+                    </button>
+                    <button
+                      type="button"
+                      class="opt-btn appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[12.5px] font-semibold px-3 py-[10px] rounded-xl cursor-pointer transition-all duration-[180ms] flex flex-1 basis-auto justify-center items-center text-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Side Quests"
+                    >
+                      Side Quests
+                    </button>
+                    <button
+                      type="button"
+                      class="opt-btn appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[12.5px] font-semibold px-3 py-[10px] rounded-xl cursor-pointer transition-all duration-[180ms] flex flex-1 basis-auto justify-center items-center text-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Full Yapping"
+                    >
+                      Full Yapping
+                    </button>
+                  </div>
+                </div>
+
+                <div class="mb-5">
+                  <div class="flex justify-between items-center font-mono text-[10.5px] font-bold tracking-[0.08em] text-muted uppercase mb-[9px]">
+                    <span class="text-lime">03 // Pick a snack</span>
+                  </div>
+                  <div class="flex flex-wrap gap-2" id="snackGroup">
+                    <button
+                      type="button"
+                      class="opt-btn is-selected appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[12.5px] font-semibold px-3 py-[10px] rounded-xl cursor-pointer transition-all duration-[180ms] flex flex-1 basis-auto justify-center items-center text-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Hot Momos"
+                    >
+                      Hot Momos
+                    </button>
+                    <button type="button" class="opt-btn appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[12.5px] font-semibold px-3 py-[10px] rounded-xl cursor-pointer transition-all duration-[180ms] flex flex-1 basis-auto justify-center items-center text-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]" data-val="Gol Gappe">
+                      Gol Gappe
+                    </button>
+                    <button
+                      type="button"
+                      class="opt-btn appearance-none border border-white/[0.14] bg-white/[0.04] text-main font-ui text-[12.5px] font-semibold px-3 py-[10px] rounded-xl cursor-pointer transition-all duration-[180ms] flex flex-1 basis-auto justify-center items-center text-center active:scale-[0.97] [&.is-selected]:bg-lime [&.is-selected]:border-lime [&.is-selected]:text-obsidian [&.is-selected]:font-extrabold [&.is-selected]:shadow-[0_8px_20px_rgba(217,255,67,0.22)]"
+                      data-val="Peri-Peri Fries"
+                    >
+                      Peri-Peri Fries
+                    </button>
+                  </div>
+                </div>
+
+                <div class="bg-black/50 border border-white/[0.12] border-l-[3px] border-l-lime rounded-xl p-[13px] mb-4">
+                  <span class="font-mono text-[9.5px] tracking-[0.1em] text-muted mb-[6px] block">LIVE DISPATCH PREVIEW</span>
+                  <p id="dispatchText" class="font-mono text-[11.5px] leading-[1.5] text-gray-200"></p>
+                </div>
+
+                <div class="flex flex-col gap-[9px]">
+                  <a
+                    id="whatsappBtn"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full min-h-12 px-4 py-[14px] rounded-xl bg-[#d9ff43] text-[#090a0d] font-mono text-[12.5px] font-extrabold tracking-[0.06em] uppercase no-underline inline-flex items-center justify-center gap-2 transition-transform duration-150 active:scale-[0.98]"
+                  >
+                    <span class="inline">Send on WhatsApp</span>
+                    <svg
+                      class="w-4 h-4 shrink-0"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path class="fill-none stroke-current" d="M22 2 11 13" />
+                      <path class="fill-none stroke-current" d="m22 2-7 20-4-9-9-4 20-7z" />
+                    </svg>
+                  </a>
+                  <button id="copyDmBtn" type="button" class="w-full min-h-11 px-4 py-3 rounded-xl bg-white/5 border border-white/20 text-[#f4f1ea] font-mono text-[11.5px] font-bold tracking-[0.05em] uppercase cursor-pointer transition-colors duration-200 [&.is-copied]:bg-lime/[0.14] [&.is-copied]:border-lime [&.is-copied]:text-lime">
+                    Copy for Instagram DM
+                  </button>
+                </div>
+                <p id="copyToast" class="text-center font-mono text-[10px] text-[#d9ff43] mt-[10px] opacity-0 transition-opacity duration-200 [&.is-visible]:opacity-100">
+                  COPIED // READY TO PASTE IN INSTAGRAM DM
+                </p>
+              </div>
+            </section>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Footer with Social Links -->
-    <footer class="footer">
-      <p class="footer-copy">
+    <section class="relative bg-paper border-t-[3px] border-ink py-[40px] min-[901px]:py-[60px] pb-[60px] min-[901px]:pb-[80px] overflow-hidden overflow-x-hidden" id="driftWallContainer">
+      <div class="text-center relative z-[5] mb-[25px] pointer-events-none">
+        <div class="inline-block font-bold text-[0.75rem] px-[10px] py-1 border-2 border-ink bg-pop-cyan shadow-[2px_2px_0px_#121212] w-fit">PHOTO WALL</div>
+        <h2 class="font-display text-[1.8rem] min-[901px]:text-[2.8rem] mt-[10px]">The Drift Wall</h2>
+        <p class="text-slate-500 font-semibold">Move your mouse around to see your cutie.</p>
+      </div>
+
+      <div class="drift-stage relative w-screen h-[440px] min-[901px]:h-[680px] overflow-hidden flex items-center justify-center">
+        <div class="absolute flex flex-col gap-5 will-change-transform" id="driftBoard"></div>
+      </div>
+    </section>
+
+    <footer class="text-center py-12 px-5 border-t-[3px] border-ink font-semibold text-[0.9rem] bg-slate-50 flex flex-col items-center gap-5">
+      <p class="m-0">
         © 2026 KRISHAN. No warranties express or implied. GOL GAPEEE not
         included automatically.
       </p>
 
-      <div class="footer-socials">
+      <div class="flex flex-wrap justify-center gap-3">
         <a
           href="https://www.instagram.com/corny_ass_mofo_stayaway_/?__pwa=1"
           target="_blank"
           rel="noopener noreferrer"
-          class="social-pill ig"
+          class="no-underline font-bold text-[0.9rem] text-ink bg-white px-[18px] py-2 border-2 border-ink rounded-full shadow-blockSm inline-flex items-center gap-[6px] transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:bg-pop-pink hover:text-white"
         >
           📸 Instagram
         </a>
@@ -621,7 +708,7 @@
           href="https://wa.me/917505380696"
           target="_blank"
           rel="noopener noreferrer"
-          class="social-pill wa"
+          class="no-underline font-bold text-[0.9rem] text-ink bg-white px-[18px] py-2 border-2 border-ink rounded-full shadow-blockSm inline-flex items-center gap-[6px] transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:bg-[#25d366] hover:text-white"
         >
           💬 WhatsApp
         </a>
@@ -629,7 +716,7 @@
           href="https://x.com/yourusername"
           target="_blank"
           rel="noopener noreferrer"
-          class="social-pill x"
+          class="no-underline font-bold text-[0.9rem] text-ink bg-white px-[18px] py-2 border-2 border-ink rounded-full shadow-blockSm inline-flex items-center gap-[6px] transition-all duration-150 hover:-translate-x-[2px] hover:-translate-y-[2px] hover:bg-ink hover:text-white"
         >
           ✖️ X
         </a>
@@ -639,6 +726,10 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/cursor.js"></script>
+    <script src="assets/js/home-scroll.js"></script>
+    <script src="assets/js/quiz.js"></script>
+    <script src="assets/js/drift-wall.js"></script>
+    <script src="assets/js/dossier.js"></script>
   </body>
 </html>

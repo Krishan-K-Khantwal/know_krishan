@@ -13,205 +13,183 @@
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="styles.css?v=6" />
-    <link rel="stylesheet" href="roles.css?v=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
   </head>
-  <body class="roles-body">
-    <div class="cursor-dot" id="cursorDot"></div>
-    <div class="cursor-ring" id="cursorRing"></div>
+  <body class="font-body bg-paper text-ink leading-[1.6] min-h-screen">
+    <div class="w-2 h-2 bg-pop-pink rounded-full fixed top-0 left-0 pointer-events-none z-[9999] [@media(hover:none)_and_(pointer:coarse)]:hidden" id="cursorDot"></div>
+    <div class="w-[34px] h-[34px] border-2 border-ink rounded-full fixed top-0 left-0 pointer-events-none z-[9998] [@media(hover:none)_and_(pointer:coarse)]:hidden" id="cursorRing"></div>
 
-    <!-- Header Navigation -->
-    <header class="navbar">
-      <a href="index.html" class="brand" style="text-decoration: none; color: inherit;">
-        KRISHAN.EXE
-      </a>
-      
-      <div class="status-badge">
-        <span class="pulse-dot"></span> REQUISITION #KRISH-9901
+    <header class="fixed top-0 left-0 w-full h-[60px] md:h-[70px] bg-paper border-b-[3px] border-ink flex items-center justify-between px-4 md:px-[5%] z-[100]">
+      <a href="index.html" class="font-display text-[1.3rem] md:text-[1.6rem] tracking-[1px] no-underline text-ink">KRISHAN.EXE</a>
+
+      <div class="hidden md:flex items-center gap-2 text-[0.85rem] font-bold bg-slate-100 px-[14px] py-[6px] rounded-full border-2 border-ink">
+        <span class="w-[10px] h-[10px] bg-emerald-500 rounded-full inline-block animate-pulse-dot"></span> REQUISITION #KRISH-9901
       </div>
 
-      <div class="nav-actions">
-        <a href="index.html#compatibility" class="cta-pill-nav">
-          Check Match % 🚀
-        </a>
-        <a href="index.html" class="cta-pill-nav pill-jd">
-          ← Back to Dossier
-        </a>
+      <div class="flex items-center gap-[6px] md:gap-[10px]">
+        <a href="index.html#compatibility" class="no-underline font-bold text-[0.72rem] md:text-[0.9rem] text-ink bg-pop-yellow px-[10px] md:px-[18px] py-[6px] md:py-2 border-2 border-ink shadow-blockSm transition-all duration-150 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#121212]">Check Match % 🚀</a>
+        <a href="index.html" class="no-underline font-bold text-[0.72rem] md:text-[0.9rem] text-ink bg-pop-cyan px-[10px] md:px-[18px] py-[6px] md:py-2 border-2 border-ink shadow-blockSm transition-all duration-150 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[1px_1px_0px_#121212] hover:bg-pop-pink hover:text-white">← Back to Dossier</a>
       </div>
     </header>
 
-    <main class="roles-container">
-      <!-- Stamp Element -->
-      <div class="urgent-stamp">HIRING IMMEDIATELY</div>
+    <main class="max-w-[860px] mx-auto mt-[100px] mb-[60px] px-5 relative flex flex-col gap-[30px] max-[768px]:mt-20">
+      <div class="absolute top-0 right-[30px] font-display text-[1.2rem] text-red-500 border-4 border-dashed border-red-500 px-[14px] py-[6px] uppercase rotate-[12deg] pointer-events-none bg-white/95 shadow-[3px_3px_0px_#ef4444] z-10 max-[768px]:static max-[768px]:inline-block max-[768px]:mb-3 max-[768px]:-rotate-[3deg] max-[768px]:text-[0.95rem]">HIRING IMMEDIATELY</div>
 
-      <!-- Header Card -->
-      <section class="jd-card jd-hero-card">
-        <div class="badge-pop alert-badge">SYS_STATUS: URGENT VACANCY</div>
-        <h1 class="jd-title">
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border-2 border-ink shadow-[2px_2px_0px_#121212] w-fit mb-4 bg-pop-pink text-white">SYS_STATUS: URGENT VACANCY</div>
+        <h1 class="font-display text-[1.85rem] min-[769px]:text-[2.5rem] leading-[1.2] my-[14px]">
           Chief Girlfriend Officer &amp; Future Home Minister
         </h1>
 
-        <div class="meta-strip-grid">
-          <div class="meta-item">
-            <span class="meta-label">Band Level</span>
-            <strong class="meta-val">L6 (Executive Heart Officer)</strong>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-[14px] bg-slate-50 border-[3px] border-ink rounded-lg p-4">
+          <div class="meta-item flex flex-col">
+            <span class="text-[0.72rem] uppercase font-bold text-slate-500">Band Level</span>
+            <strong class="text-[1rem] font-bold">L6 (Executive Heart Officer)</strong>
           </div>
-          <div class="meta-item">
-            <span class="meta-label">Requisition ID</span>
-            <strong class="meta-val">#KRISH-9901</strong>
+          <div class="meta-item flex flex-col">
+            <span class="text-[0.72rem] uppercase font-bold text-slate-500">Requisition ID</span>
+            <strong class="text-[1rem] font-bold">#KRISH-9901</strong>
           </div>
-          <div class="meta-item">
-            <span class="meta-label">Location</span>
-            <strong class="meta-val"
-              >AAPKE DIL ME / Nearest Gol Gappe Stall</strong
-            >
+          <div class="meta-item flex flex-col">
+            <span class="text-[0.72rem] uppercase font-bold text-slate-500">Location</span>
+            <strong class="text-[1rem] font-bold">AAPKE DIL ME / Nearest Gol Gappe Stall</strong>
           </div>
-          <div class="meta-item">
-            <span class="meta-label">Reporting To</span>
-            <strong class="meta-val">Krishan (and occasionally Mom)</strong>
+          <div class="meta-item flex flex-col">
+            <span class="text-[0.72rem] uppercase font-bold text-slate-500">Reporting To</span>
+            <strong class="text-[1rem] font-bold">Krishan (and occasionally Mom)</strong>
           </div>
-          <div class="meta-item">
-            <span class="meta-label">Employment Type</span>
-            <strong class="meta-val"> Full-Time / Permanent Masti</strong>
+          <div class="meta-item flex flex-col">
+            <span class="text-[0.72rem] uppercase font-bold text-slate-500">Employment Type</span>
+            <strong class="text-[1rem] font-bold"> Full-Time / Permanent Masti</strong>
           </div>
         </div>
       </section>
 
-      <!-- Role Overview -->
-      <section class="jd-card">
-        <div
-          class="badge-pop"
-          style="background: var(--accent-yellow); color: var(--text-dark)"
-        >
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border-2 border-ink bg-pop-yellow text-ink shadow-[2px_2px_0px_#121212] w-fit mb-4">
           EXECUTIVE SUMMARY
         </div>
-        <h2 class="card-hero-title">Role Overview</h2>
-        <p class="jd-desc">
-          <strong>KRISHAN.EXE</strong> is aggressively scaling personal life
+        <h2 class="font-display text-[1.6rem] md:text-[2rem] mb-2">Role Overview</h2>
+        <p class="text-[1.15rem] leading-[1.6] text-slate-700 mt-[10px]">
+          <strong class="font-bold">KRISHAN.EXE</strong> is aggressively scaling personal life
           operations. Seeking one qualified individual for a permanent,
           non-dilutable equity stake in daily shenanigans, tactical snack
           arbitration, and mutual bed-rot management.
         </p>
       </section>
 
-      <!-- Key Responsibilities -->
-      <section class="jd-card">
-        <div class="badge-pop">CORE DELIVERABLES</div>
-        <h2 class="card-hero-title">Key Responsibilities (KPIs)</h2>
-        <ul class="jd-list">
-          <li>
-            <strong>Food Arbitration:</strong> Swiftly decide
-            <em>"kya khana hai"</em> when Krishan says
-            <em>"kuch bhi chalega"</em> (Strict 3-minute SLA).
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border-2 border-ink bg-pop-cyan shadow-[2px_2px_0px_#121212] w-fit mb-4">CORE DELIVERABLES</div>
+        <h2 class="font-display text-[1.6rem] md:text-[2rem] mb-2">Key Responsibilities (KPIs)</h2>
+        <ul class="list-none flex flex-col gap-[14px] mt-[15px]">
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Food Arbitration:</strong> Swiftly decide
+            <em class="italic">"kya khana hai"</em> when Krishan says
+            <em class="italic">"kuch bhi chalega"</em> (Strict 3-minute SLA).
           </li>
-          <li>
-            <strong>Drama Reception:</strong> Nod solemnly and provide 100%
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Drama Reception:</strong> Nod solemnly and provide 100%
             biased emotional backing for stories about people you have never
             met.
           </li>
-          <li>
-            <strong>Emergency Dispatch:</strong> Send and review unhinged
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Emergency Dispatch:</strong> Send and review unhinged
             Instagram reels between 1:00 AM and 3:30 AM without context.
           </li>
-          <li>
-            <strong>Bug &amp; Pest Oversight:</strong> Supervise from a safe
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Bug &amp; Pest Oversight:</strong> Supervise from a safe
             distance while Krishan relocates house spiders respectfully.
           </li>
-          <li>
-            <strong>Aux Cable Management:</strong> Curate car rides with
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Aux Cable Management:</strong> Curate car rides with
             emotional precision (strictly zero bad Bollywood EDM remixes).
           </li>
         </ul>
       </section>
 
-      <!--Perks and Benifits-->
-    <section class="jd-card">
-  <div class="badge-pop badge-perks">✨ INDUSTRY-LEADING PERKS SUITE</div>
-  <h2 class="card-hero-title">Perks & Benefits</h2>
-  <ul class="jd-list">
-          <li>
-            <strong>Snack Equity & Dividends:</strong> Unlimited supply of fries and chatpata snacks 
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border border-purple-500/35 bg-purple-500/10 text-purple-400 shadow-[2px_2px_0px_#121212] w-fit mb-4">✨ INDUSTRY-LEADING PERKS SUITE</div>
+        <h2 class="font-display text-[1.6rem] md:text-[2rem] mb-2">Perks &amp; Benefits</h2>
+        <ul class="list-none flex flex-col gap-[14px] mt-[15px]">
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Snack Equity &amp; Dividends:</strong> Unlimited supply of fries and chatpata snacks
             (Subject to an automated Krishan tax of 1 fry per every 5 fries consumed).
           </li>
-          <li>
-            <strong>Algorithmic Audio Curation:</strong>Access to personalized, 
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Algorithmic Audio Curation:</strong> Access to personalized,
             private Spotify playlists architected with aggressive emotional precision for late-night drives.
           </li>
-          <li>
-            <strong>Agile Dispute Resolution:</strong>Zero corporate bureaucracy or silent treatment; 
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Agile Dispute Resolution:</strong> Zero corporate bureaucracy or silent treatment;
             all domestic friction is formally arbitrated via steaming momos or best-of-three stone-paper-scissors.
           </li>
         </ul>
       </section>
 
-      <!-- Minimum Qualifications -->
-      <section class="jd-card">
-        <div class="badge-pop alert-badge">MANDATORY PREREQUISITES</div>
-        <h2 class="card-hero-title">Minimum Qualifications</h2>
-        <ul class="jd-list">
-          <li>
-            <strong>Mandatory Protocol:</strong> Strictly zero sleeping before
-            delivering the operational <em>"good night bachha"</em>.
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border-2 border-ink shadow-[2px_2px_0px_#121212] w-fit mb-4 bg-pop-pink text-white">MANDATORY PREREQUISITES</div>
+        <h2 class="font-display text-[1.6rem] md:text-[2rem] mb-2">Minimum Qualifications</h2>
+        <ul class="list-none flex flex-col gap-[14px] mt-[15px]">
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Mandatory Protocol:</strong> Strictly zero sleeping before
+            delivering the operational <em class="italic">"good night bachha"</em>.
           </li>
-          <li>
-            <strong>Animal Compatibility:</strong> High dog-to-human affinity
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Animal Compatibility:</strong> High dog-to-human affinity
             ratio.
           </li>
-          <li>
-            <strong>Humor Tolerance:</strong> 2+ years of experience tolerating
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Humor Tolerance:</strong> 2+ years of experience tolerating
             mid-tier corny jokes and sudden philosophical overthinking on a
             Tuesday afternoon.
           </li>
-          <li>
-            <strong>Mom Approval Synergy:</strong> Willingness to let Krishan’s
+          <li class="relative pl-[30px] text-[1.05rem] before:content-['⚡'] before:absolute before:left-0 before:text-[1rem]">
+            <strong class="font-bold">Mom Approval Synergy:</strong> Willingness to let Krishan’s
             mom brag that he does dishes proactively.
           </li>
         </ul>
       </section>
 
-      <!-- Compensation & Perks Table -->
-      <section class="jd-card">
-        <div
-          class="badge-pop"
-          style="background: var(--accent-purple); color: #fff"
-        >
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border-2 border-ink bg-pop-purple text-white shadow-[2px_2px_0px_#121212] w-fit mb-4">
           TOTAL REWARDS PACKAGE
         </div>
-        <h2 class="card-hero-title">Compensation &amp; Perks Breakdown</h2>
+        <h2 class="font-display text-[1.6rem] md:text-[2rem] mb-2">Compensation &amp; Perks Breakdown</h2>
 
-        <div class="table-responsive">
-          <table class="jd-table">
-            <thead>
-              <tr>
-                <th>Component</th>
-                <th>Package Details</th>
+        <div class="w-full overflow-x-auto mt-4">
+          <table class="w-full border-collapse text-left border-[3px] border-ink shadow-[4px_4px_0px_#121212] bg-white">
+            <thead class="table-header-group">
+              <tr class="odd:bg-white even:bg-slate-50">
+                <th class="p-4 border-2 border-ink bg-pop-yellow font-display text-[1.1rem]">Component</th>
+                <th class="p-4 border-2 border-ink bg-pop-yellow font-display text-[1.1rem]">Package Details</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td><strong>Snack Equity</strong></td>
-                <td>
-                  Unlimited supply of fries / chatpata snacks <br>(Subjected to
-                  20% Krishan tax: 1 fry per 5 fries)</br>
+            <tbody class="table-row-group">
+              <tr class="odd:bg-white even:bg-slate-50">
+                <td class="p-4 border-2 border-ink text-[0.95rem]"><strong class="font-bold">Snack Equity</strong></td>
+                <td class="p-4 border-2 border-ink text-[0.95rem]">
+                  Unlimited supply of fries / chatpata snacks <br class="block" />(Subjected to
+                  20% Krishan tax: 1 fry per 5 fries)
                 </td>
               </tr>
-              <tr>
-                <td><strong>Response SLA</strong></td>
-                <td>
+              <tr class="odd:bg-white even:bg-slate-50">
+                <td class="p-4 border-2 border-ink text-[0.95rem]"><strong class="font-bold">Response SLA</strong></td>
+                <td class="p-4 border-2 border-ink text-[0.95rem]">
                   &lt;60 second text turnaround; VIP priority bypass through Do
                   Not Disturb.
                 </td>
               </tr>
-              <tr>
-                <td><strong>Grievance Redressal</strong></td>
-                <td>
+              <tr class="odd:bg-white even:bg-slate-50">
+                <td class="p-4 border-2 border-ink text-[0.95rem]"><strong class="font-bold">Grievance Redressal</strong></td>
+                <td class="p-4 border-2 border-ink text-[0.95rem]">
                   Zero bureaucracy — disputes resolved via hot momos or
                   rock-paper-scissors.
                 </td>
               </tr>
-              <tr>
-                <td><strong>Safety Net</strong></td>
-                <td>
+              <tr class="odd:bg-white even:bg-slate-50">
+                <td class="p-4 border-2 border-ink text-[0.95rem]"><strong class="font-bold">Safety Net</strong></td>
+                <td class="p-4 border-2 border-ink text-[0.95rem]">
                   A guy who burnt himself protecting a friend of 7 years. Proven
                   10/10 loyalty record.
                 </td>
@@ -221,27 +199,23 @@
         </div>
       </section>
 
-      <!-- Probation vs Full-Time -->
-      <section class="jd-card">
-        <div
-          class="badge-pop"
-          style="background: var(--accent-cyan); color: var(--text-dark)"
-        >
+      <section class="jd-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.75rem] font-bold px-[10px] py-1 border-2 border-ink bg-pop-cyan text-ink shadow-[2px_2px_0px_#121212] w-fit mb-4">
           GROWTH PATHWAY
         </div>
-        <h2 class="card-hero-title">Probation vs. Full-Time Career Ladder</h2>
+        <h2 class="font-display text-[1.6rem] md:text-[2rem] mb-2">Probation vs. Full-Time Career Ladder</h2>
 
-        <div class="probation-grid">
-          <div class="probation-box">
-            <h3>⏳ Month 1–3 (Probation)</h3>
-            <p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+          <div class="bg-white border-[3px] border-ink rounded-lg p-5 shadow-[4px_4px_0px_#121212]">
+            <h3 class="font-display text-[1.25rem] mb-2">⏳ Month 1–3 (Probation)</h3>
+            <p class="text-[1rem] leading-[1.6]">
               Vibe checks, testing favorite food spots, and determining who
               texts first after an argument.
             </p>
           </div>
-          <div class="probation-box permanent">
-            <h3>💍 Permanent Tenured Role</h3>
-            <p>
+          <div class="bg-[#fdf4ff] border-[3px] border-pop-purple rounded-lg p-5 shadow-[4px_4px_0px_#7000ff]">
+            <h3 class="font-display text-[1.25rem] mb-2 text-pop-purple">💍 Permanent Tenured Role</h3>
+            <p class="text-[1rem] leading-[1.6]">
               Automatic veto power over Krishan's bad outfits, guaranteed
               plus-one at family functions, and unlimited forehead kisses.
             </p>
@@ -249,10 +223,9 @@
         </div>
       </section>
 
-      <!-- Fine Print & Application Action -->
-      <section class="jd-card jd-action-card">
-        <div class="fine-print">
-          ⚠️ <strong>Fine Print &amp; Disclaimers:</strong> Applications with
+      <section class="jd-card jd-action-card bg-white border-4 border-ink shadow-block rounded-[20px] p-9 relative max-[768px]:px-[18px] max-[768px]:py-[22px]">
+        <div class="text-[0.85rem] font-semibold text-slate-600 bg-red-50 border-2 border-red-500 p-[14px] rounded-lg mb-6">
+          ⚠️ <strong class="font-bold">Fine Print &amp; Disclaimers:</strong> Applications with
           cats as primary references will face rigorous manual review. Past
           compatibility test scores below 60% are void upon presentation of
           chatpata snacks.
@@ -262,21 +235,21 @@
           href="https://wa.me/917505380696?text=Subject:%20Formal%20Application%20for%20Chief%20Girlfriend%20Officer.%20Please%20review%20my%20profile."
           target="_blank"
           rel="noopener noreferrer"
-          class="btn-apply-action"
+          class="block text-center w-full p-4 min-[769px]:p-5 font-display text-[1.1rem] min-[769px]:text-[1.4rem] text-white bg-emerald-500 border-4 border-ink rounded-lg shadow-block no-underline transition-all duration-150 hover:-translate-x-[3px] hover:-translate-y-[3px] hover:shadow-blockHover hover:bg-emerald-600 active:translate-x-[2px] active:translate-y-[2px] active:shadow-blockActive"
         >
           📩 1-CLICK APPLY VIA WHATSAPP
         </a>
       </section>
     </main>
 
-    <footer class="footer">
-      <p class="footer-copy">
+    <footer class="text-center py-12 px-5 border-t-[3px] border-ink font-semibold text-[0.9rem] bg-slate-50">
+      <p class="m-0">
         © 2026 KRISHAN.EXE Human Resources Division. Equal Opportunity Snack
         Consumer.
       </p>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/cursor.js"></script>
   </body>
 </html>
